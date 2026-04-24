@@ -99,7 +99,6 @@ export async function invoiceRoutes(app: FastifyInstance) {
     reply
       .header('Content-Type', 'application/pdf')
       .header('Content-Disposition', `attachment; filename="INV-${invoice.invoiceNumber}.pdf"`)
-      .header('Content-Length', pdfBuffer.length)
       .send(pdfBuffer)
   })
 }
