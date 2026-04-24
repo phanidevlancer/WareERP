@@ -1,0 +1,4404 @@
+{
+  "projects": [
+    {
+      "name": "projects/9732105748382052737",
+      "title": "ERP Design Guidelines",
+      "visibility": "PRIVATE",
+      "createTime": "2026-04-24T04:39:41.193095Z",
+      "updateTime": "2026-04-24T04:49:57.284870Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/9732105748382052737/files/89e5e167f7b846e0b5fb63495d06be1a",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uirNz0IhoiuqYa_rV1zAwclG_WnS5J8qlBfqcWvAYyS2CaRVIZaW1_go52nHrs3F7P4ky0VMExOw6d_30FNpeWny1Ab7HkmuYzc8uiPnQVzegACjGbWMK1u8kwlliJqrSU_oPrTOds2BamJ48qnB0m6CAzjUkQGsLJ9ks0nqnuCaclqEZMSYuCV5G533Rf8TM9N_ofmjr9h3gLuIH8uRw234XUiQaJjjBZ3_cU0xne_tEVMegFRX6ryuFI"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#3046D3",
+        "namedColors": {
+          "background": "#fbf8ff",
+          "error": "#ba1a1a",
+          "error_container": "#ffdad6",
+          "inverse_on_surface": "#f1effb",
+          "inverse_primary": "#bcc3ff",
+          "inverse_surface": "#2f3039",
+          "on_background": "#1a1b23",
+          "on_error": "#ffffff",
+          "on_error_container": "#93000a",
+          "on_primary": "#ffffff",
+          "on_primary_container": "#c6cbff",
+          "on_primary_fixed": "#000d60",
+          "on_primary_fixed_variant": "#1731c2",
+          "on_secondary": "#ffffff",
+          "on_secondary_container": "#fffbff",
+          "on_secondary_fixed": "#0f0069",
+          "on_secondary_fixed_variant": "#3323cc",
+          "on_surface": "#1a1b23",
+          "on_surface_variant": "#444655",
+          "on_tertiary": "#ffffff",
+          "on_tertiary_container": "#ffc0aa",
+          "on_tertiary_fixed": "#380d00",
+          "on_tertiary_fixed_variant": "#802a00",
+          "outline": "#757686",
+          "outline_variant": "#c5c5d7",
+          "primary": "#0928bc",
+          "primary_container": "#3046d3",
+          "primary_fixed": "#dfe0ff",
+          "primary_fixed_dim": "#bcc3ff",
+          "secondary": "#4b41e1",
+          "secondary_container": "#645efb",
+          "secondary_fixed": "#e2dfff",
+          "secondary_fixed_dim": "#c3c0ff",
+          "surface": "#fbf8ff",
+          "surface_bright": "#fbf8ff",
+          "surface_container": "#eeecf9",
+          "surface_container_high": "#e9e7f3",
+          "surface_container_highest": "#e3e1ed",
+          "surface_container_low": "#f4f2fe",
+          "surface_container_lowest": "#ffffff",
+          "surface_dim": "#dad9e4",
+          "surface_tint": "#384dda",
+          "surface_variant": "#e3e1ed",
+          "tertiary": "#762600",
+          "tertiary_container": "#9d3500",
+          "tertiary_fixed": "#ffdbce",
+          "tertiary_fixed_dim": "#ffb59a"
+        },
+        "designMd": "---\nname: Modern Industrial Nexus\ncolors:\n  surface: '#fbf8ff'\n  surface-dim: '#dad9e4'\n  surface-bright: '#fbf8ff'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f4f2fe'\n  surface-container: '#eeecf9'\n  surface-container-high: '#e9e7f3'\n  surface-container-highest: '#e3e1ed'\n  on-surface: '#1a1b23'\n  on-surface-variant: '#444655'\n  inverse-surface: '#2f3039'\n  inverse-on-surface: '#f1effb'\n  outline: '#757686'\n  outline-variant: '#c5c5d7'\n  surface-tint: '#384dda'\n  primary: '#0928bc'\n  on-primary: '#ffffff'\n  primary-container: '#3046d3'\n  on-primary-container: '#c6cbff'\n  inverse-primary: '#bcc3ff'\n  secondary: '#4b41e1'\n  on-secondary: '#ffffff'\n  secondary-container: '#645efb'\n  on-secondary-container: '#fffbff'\n  tertiary: '#762600'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#9d3500'\n  on-tertiary-container: '#ffc0aa'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#dfe0ff'\n  primary-fixed-dim: '#bcc3ff'\n  on-primary-fixed: '#000d60'\n  on-primary-fixed-variant: '#1731c2'\n  secondary-fixed: '#e2dfff'\n  secondary-fixed-dim: '#c3c0ff'\n  on-secondary-fixed: '#0f0069'\n  on-secondary-fixed-variant: '#3323cc'\n  tertiary-fixed: '#ffdbce'\n  tertiary-fixed-dim: '#ffb59a'\n  on-tertiary-fixed: '#380d00'\n  on-tertiary-fixed-variant: '#802a00'\n  background: '#fbf8ff'\n  on-background: '#1a1b23'\n  surface-variant: '#e3e1ed'\ntypography:\n  h1:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n    letterSpacing: -0.02em\n  h2:\n    fontFamily: Inter\n    fontSize: 18px\n    fontWeight: '600'\n    lineHeight: 26px\n    letterSpacing: -0.01em\n  h3:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '600'\n    lineHeight: 24px\n  body-md:\n    fontFamily: Inter\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  body-sm:\n    fontFamily: Inter\n    fontSize: 13px\n    fontWeight: '400'\n    lineHeight: 18px\n  label-caps:\n    fontFamily: Inter\n    fontSize: 11px\n    fontWeight: '700'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  data-tabular:\n    fontFamily: Inter\n    fontSize: 13px\n    fontWeight: '500'\n    lineHeight: 18px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  unit: 4px\n  container-padding: 24px\n  gutter: 20px\n  component-gap-sm: 8px\n  component-gap-md: 16px\n---\n\n## Brand & Style\n\nThe design system adopts a **Corporate Modern** aesthetic tailored for high-stakes enterprise environments. It prioritizes clarity, systematic order, and rapid data ingestion while maintaining a sophisticated visual edge. The personality is authoritative yet accessible—moving away from the coldness of legacy ERPs toward the fluidity of modern SaaS.\n\nThe visual narrative is driven by structured density. It uses a combination of high-contrast navigation surfaces and airy content areas to reduce cognitive load during long-term usage. The style favors precision over decoration, utilizing thin borders and mathematical spacing to create a sense of operational reliability.\n\n## Colors\n\nThis design system utilizes a high-contrast palette to distinguish between navigation and workspace. The primary royal blue provides a foundation of trust and stability, while the secondary indigo is used for interactive accents and primary actions.\n\n- **Primary & Secondary:** Used for branding, active states, and focus indicators.\n- **Sidebar:** A deep indigo vertical gradient creates a strong structural anchor on the left, isolating global navigation from the workspace.\n- **Surface & Background:** The #F5F7FA background acts as a neutral canvas for white (#FFFFFF) component cards, ensuring that data points remain the focal point.\n- **Semantic Palette:** Status colors follow industry standards but are calibrated for accessibility, with a specific \"Packed\" purple to denote finalized inventory/logistics states.\n\n## Typography\n\nThe system utilizes **Inter** exclusively to leverage its exceptional legibility in data-heavy environments. The typographic scale is deliberately compact to maximize information density without sacrificing readability.\n\nA key feature of this system is the use of **Tabular Figures** for all numeric data in tables and KPI cards, ensuring that columns of numbers align vertically for easy comparison. Headlines are kept tight and bold to provide clear section anchors, while secondary labels use a tracked-out uppercase style for category identification.\n\n## Layout & Spacing\n\nThis design system uses a **Fluid Grid** model with a 12-column layout for the main content area. The sidebar is fixed at 260px, while the remaining viewport expands to accommodate multi-column forms and wide data tables.\n\nA strict 4px baseline grid governs all internal component spacing. Dashboards should utilize a 20px gutter between cards to maintain a balance between density and breathing room. For complex data-entry screens, a multi-column structure (typically 2 or 3 columns) is preferred to prevent excessive eye travel on wide monitors.\n\n## Elevation & Depth\n\nHierarchy is established through **Low-contrast outlines** and tonal layering rather than aggressive shadows. \n\n- **Level 0 (Background):** #F5F7FA (Base surface).\n- **Level 1 (Cards/Containers):** #FFFFFF with a 1px solid border of #E5E7EB. \n- **Level 2 (Interactive):** Elements like dropdowns or modals use a subtle ambient shadow (0px 4px 12px rgba(0,0,0,0.05)) to suggest float without breaking the flat, professional aesthetic.\n\nThe sidebar uses depth through color saturation rather than physical elevation, creating a clear mental model of \"Navigation\" vs \"Action.\"\n\n## Shapes\n\nThe design system employs a **Rounded** shape language with a base radius of 10px. This specific radius is used to soften the \"industrial\" feel of the ERP, making the software feel more modern and approachable. \n\n- **Small Components:** Buttons and input fields use a 6px radius for a more precise, functional look.\n- **Containers:** KPI cards and main content blocks use the signature 10px radius.\n- **Status Badges:** Use a fully pill-shaped (100px) radius to distinguish them from interactive buttons.\n\n## Components\n\n### Data Tables\nTables are the core of this design system. They must use a compact vertical padding (8px to 12px per row) with thin horizontal dividers. Column headers use the `label-caps` style. Zebra striping is not required; instead, use a subtle hover state (#F9FAFB) to assist line tracking.\n\n### KPI Cards\nCards feature a standard 10px radius and a 1px border. They should include a primary metric (H1), a trend indicator (Success or Danger small text), and a background-tinted icon in the top right for visual categorization.\n\n### Buttons & Inputs\n- **Primary Buttons:** Solid #3046D3 with white text.\n- **Secondary Buttons:** Ghost style with #E5E7EB border and #3046D3 text.\n- **Inputs:** Height should be fixed at 36px or 40px for a compact feel. The border-color transitions to #3046D3 on focus with a 2px soft outer glow.\n\n### Charts\nArea and donut charts should utilize the status color palette. Area charts must use a 10% opacity fill of the stroke color to maintain clarity in overlapping data sets. Gradients are permitted in chart fills to mirror the sidebar's depth.\n\n### Status Badges\nBadges use a \"light\" background (10% opacity of the status color) with high-contrast text for maximum readability without dominating the visual hierarchy of the table row.",
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#3046D3",
+        "overrideSecondaryColor": "#4F46E5",
+        "spacingScale": 2,
+        "typography": {
+          "body-md": {
+            "fontFamily": "Inter",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20px"
+          },
+          "body-sm": {
+            "fontFamily": "Inter",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "18px"
+          },
+          "data-tabular": {
+            "fontFamily": "Inter",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "18px"
+          },
+          "h1": {
+            "fontFamily": "Inter",
+            "fontSize": "24px",
+            "fontWeight": "600",
+            "lineHeight": "32px",
+            "letterSpacing": "-0.02em"
+          },
+          "h2": {
+            "fontFamily": "Inter",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "26px",
+            "letterSpacing": "-0.01em"
+          },
+          "h3": {
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+          },
+          "label-caps": {
+            "fontFamily": "Inter",
+            "fontSize": "11px",
+            "fontWeight": "700",
+            "lineHeight": "16px",
+            "letterSpacing": "0.05em"
+          }
+        },
+        "spacing": {
+          "component-gap-md": "16px",
+          "component-gap-sm": "8px",
+          "container-padding": "24px",
+          "gutter": "20px",
+          "unit": "4px"
+        }
+      },
+      "screenInstances": [
+        {
+          "id": "079431862134402593775fcdbf3d72c0",
+          "sourceScreen": "projects/9732105748382052737/screens/079431862134402593775fcdbf3d72c0",
+          "x": 19537,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "22126bfab97445128b8d1817b690a969",
+          "sourceScreen": "projects/9732105748382052737/screens/22126bfab97445128b8d1817b690a969",
+          "x": 20881,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "22197bbc-c70b-41c1-8088-f19be27c10aa",
+          "sourceScreen": "projects/9732105748382052737/screens/621960569870879180",
+          "x": 950,
+          "y": -450,
+          "width": 512,
+          "height": 346,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "304d730d025e465b9668b6ab61aa60a0",
+          "sourceScreen": "projects/9732105748382052737/screens/304d730d025e465b9668b6ab61aa60a0",
+          "x": 4753,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "315c6a70-ce1e-4b09-bbf6-fc16fe753707",
+          "sourceScreen": "projects/9732105748382052737/screens/621960569870879990",
+          "x": 1489,
+          "y": -450,
+          "width": 512,
+          "height": 288,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "321ad266bab14338b526fee22b7777e5",
+          "sourceScreen": "projects/9732105748382052737/screens/321ad266bab14338b526fee22b7777e5",
+          "x": 6097,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "3461e9bbce2b4eb3a7e3ff67870d9b0b",
+          "sourceScreen": "projects/9732105748382052737/screens/3461e9bbce2b4eb3a7e3ff67870d9b0b",
+          "x": 24913,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "4d01a4360fb74ffa91283d618e25b8f5",
+          "sourceScreen": "projects/9732105748382052737/screens/4d01a4360fb74ffa91283d618e25b8f5",
+          "x": 27601,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "67c6face75144bdd98dc8edc46bfe727",
+          "sourceScreen": "projects/9732105748382052737/screens/67c6face75144bdd98dc8edc46bfe727",
+          "x": 16849,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "75ced0ac9e76472bb2a9ddbccff88a9c",
+          "sourceScreen": "projects/9732105748382052737/screens/75ced0ac9e76472bb2a9ddbccff88a9c",
+          "x": 3409,
+          "y": -450,
+          "width": 1280,
+          "height": 1253
+        },
+        {
+          "id": "7b078f12c3ac43faa0f39b34aa7371b1",
+          "sourceScreen": "projects/9732105748382052737/screens/7b078f12c3ac43faa0f39b34aa7371b1",
+          "x": 11473,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "81c7f872b781444baa0381d3ef0d80af",
+          "sourceScreen": "projects/9732105748382052737/screens/81c7f872b781444baa0381d3ef0d80af",
+          "x": 22225,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "8273a05ebf4f428c9c20f4e80782074a",
+          "sourceScreen": "projects/9732105748382052737/screens/8273a05ebf4f428c9c20f4e80782074a",
+          "x": 15505,
+          "y": -450,
+          "width": 1280,
+          "height": 1081
+        },
+        {
+          "id": "83dbe7a8cfa54f479d72e8834141ec66",
+          "sourceScreen": "projects/9732105748382052737/screens/83dbe7a8cfa54f479d72e8834141ec66",
+          "x": 28945,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "847936a46bd444b0b41b34f5cc852870",
+          "sourceScreen": "projects/9732105748382052737/screens/847936a46bd444b0b41b34f5cc852870",
+          "x": 10129,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "85437fb8-3a36-4376-95d4-0dbcc9062e4f",
+          "sourceScreen": "projects/9732105748382052737/screens/621960569870877560",
+          "x": -111,
+          "y": -450,
+          "width": 512,
+          "height": 503,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "9a81b652bf9741df9d7b9cd9fe87227f",
+          "sourceScreen": "projects/9732105748382052737/screens/9a81b652bf9741df9d7b9cd9fe87227f",
+          "x": 26257,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "a3a0305bb74d473cb56a6e193d9e0df6",
+          "sourceScreen": "projects/9732105748382052737/screens/a3a0305bb74d473cb56a6e193d9e0df6",
+          "x": 12817,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "assets-c6f8a4607b2c4305bbad349f58a17b53-1777005608609",
+          "x": -433,
+          "y": 136,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/c6f8a4607b2c4305bbad349f58a17b53",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "b0cd6a6a64c04cf8bd800ca32ad5d6ef",
+          "sourceScreen": "projects/9732105748382052737/screens/b0cd6a6a64c04cf8bd800ca32ad5d6ef",
+          "x": 23569,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "b9efe466-5cf1-41b2-9be5-e09c9af15e38",
+          "sourceScreen": "projects/9732105748382052737/screens/621960569870878370",
+          "x": 422,
+          "y": -450,
+          "width": 512,
+          "height": 444,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "ba54cae21db8450ca33f7fce708e4c82",
+          "sourceScreen": "projects/9732105748382052737/screens/ba54cae21db8450ca33f7fce708e4c82",
+          "x": 7441,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "d8db0cd6a66840229edf3f5c70e77b34",
+          "sourceScreen": "projects/9732105748382052737/screens/d8db0cd6a66840229edf3f5c70e77b34",
+          "x": 14161,
+          "y": -450,
+          "width": 1280,
+          "height": 1033
+        },
+        {
+          "id": "e4960685657b440bb21608a67a0f3cae",
+          "sourceScreen": "projects/9732105748382052737/screens/e4960685657b440bb21608a67a0f3cae",
+          "x": 2065,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "f7aeffbbd97d45b895bf08b9674a84c4",
+          "sourceScreen": "projects/9732105748382052737/screens/f7aeffbbd97d45b895bf08b9674a84c4",
+          "x": 30289,
+          "y": -450,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "fab89508fbeb43e0a971ddcef86b505a",
+          "sourceScreen": "projects/9732105748382052737/screens/fab89508fbeb43e0a971ddcef86b505a",
+          "x": 8785,
+          "y": -450,
+          "width": 1280,
+          "height": 1207
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/4822179429399624992",
+      "title": "WareSmart ERP Navigation Spec",
+      "visibility": "PRIVATE",
+      "createTime": "2026-04-24T02:53:56.339907Z",
+      "updateTime": "2026-04-24T04:35:07.078043Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/4822179429399624992/files/d6d09a3de9e44a8d88c0e3c72cfd61ab",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uitBuNGi6zBncDUYpfq0kw62U4AQo6uq-Uoa0-larkc94UQIIahmQHw075U_uoNOpbo7RvqCdCSuYYQQOurUz9YAPSIBlPo2Tdn1MUHFJTBfAo13ik40NVjgLhehgoXnPsL8VzFiTW5pfSkWZa-iPU-XU_0xx9WxqXxacNbM05ltQD4eUxtFPSwL6MT5r5xpK_NuwLYa1cVYRRkbUBuTQK108L4GQAlrKQaqv6bfLou7uM20vRIi27z9mE"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "roundness": "ROUND_FOUR",
+        "customColor": "#4F46E5",
+        "namedColors": {
+          "background": "#fcf8ff",
+          "error": "#ba1a1a",
+          "error_container": "#ffdad6",
+          "inverse_on_surface": "#f3effc",
+          "inverse_primary": "#c3c0ff",
+          "inverse_surface": "#302f39",
+          "on_background": "#1b1b24",
+          "on_error": "#ffffff",
+          "on_error_container": "#93000a",
+          "on_primary": "#ffffff",
+          "on_primary_container": "#dad7ff",
+          "on_primary_fixed": "#0f0069",
+          "on_primary_fixed_variant": "#3323cc",
+          "on_secondary": "#ffffff",
+          "on_secondary_container": "#454386",
+          "on_secondary_fixed": "#140f54",
+          "on_secondary_fixed_variant": "#413f82",
+          "on_surface": "#1b1b24",
+          "on_surface_variant": "#464555",
+          "on_tertiary": "#ffffff",
+          "on_tertiary_container": "#ffd2be",
+          "on_tertiary_fixed": "#351000",
+          "on_tertiary_fixed_variant": "#7b2f00",
+          "outline": "#777587",
+          "outline_variant": "#c7c4d8",
+          "primary": "#3525cd",
+          "primary_container": "#4f46e5",
+          "primary_fixed": "#e2dfff",
+          "primary_fixed_dim": "#c3c0ff",
+          "secondary": "#58579b",
+          "secondary_container": "#b6b4ff",
+          "secondary_fixed": "#e2dfff",
+          "secondary_fixed_dim": "#c3c0ff",
+          "surface": "#fcf8ff",
+          "surface_bright": "#fcf8ff",
+          "surface_container": "#f0ecf9",
+          "surface_container_high": "#eae6f4",
+          "surface_container_highest": "#e4e1ee",
+          "surface_container_low": "#f5f2ff",
+          "surface_container_lowest": "#ffffff",
+          "surface_dim": "#dcd8e5",
+          "surface_tint": "#4d44e3",
+          "surface_variant": "#e4e1ee",
+          "tertiary": "#7e3000",
+          "tertiary_container": "#a44100",
+          "tertiary_fixed": "#ffdbcc",
+          "tertiary_fixed_dim": "#ffb695"
+        },
+        "designMd": "---\nname: WareSmart ERP\ncolors:\n  surface: '#fcf8ff'\n  surface-dim: '#dcd8e5'\n  surface-bright: '#fcf8ff'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f5f2ff'\n  surface-container: '#f0ecf9'\n  surface-container-high: '#eae6f4'\n  surface-container-highest: '#e4e1ee'\n  on-surface: '#1b1b24'\n  on-surface-variant: '#464555'\n  inverse-surface: '#302f39'\n  inverse-on-surface: '#f3effc'\n  outline: '#777587'\n  outline-variant: '#c7c4d8'\n  surface-tint: '#4d44e3'\n  primary: '#3525cd'\n  on-primary: '#ffffff'\n  primary-container: '#4f46e5'\n  on-primary-container: '#dad7ff'\n  inverse-primary: '#c3c0ff'\n  secondary: '#58579b'\n  on-secondary: '#ffffff'\n  secondary-container: '#b6b4ff'\n  on-secondary-container: '#454386'\n  tertiary: '#7e3000'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#a44100'\n  on-tertiary-container: '#ffd2be'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#e2dfff'\n  primary-fixed-dim: '#c3c0ff'\n  on-primary-fixed: '#0f0069'\n  on-primary-fixed-variant: '#3323cc'\n  secondary-fixed: '#e2dfff'\n  secondary-fixed-dim: '#c3c0ff'\n  on-secondary-fixed: '#140f54'\n  on-secondary-fixed-variant: '#413f82'\n  tertiary-fixed: '#ffdbcc'\n  tertiary-fixed-dim: '#ffb695'\n  on-tertiary-fixed: '#351000'\n  on-tertiary-fixed-variant: '#7b2f00'\n  background: '#fcf8ff'\n  on-background: '#1b1b24'\n  surface-variant: '#e4e1ee'\ntypography:\n  display:\n    fontFamily: Inter\n    fontSize: 30px\n    fontWeight: '700'\n    lineHeight: 38px\n    letterSpacing: -0.02em\n  h1:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n    letterSpacing: -0.01em\n  h2:\n    fontFamily: Inter\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n    letterSpacing: -0.01em\n  h3:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '600'\n    lineHeight: 24px\n  body-base:\n    fontFamily: Inter\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  body-sm:\n    fontFamily: Inter\n    fontSize: 13px\n    fontWeight: '400'\n    lineHeight: 18px\n  label-caps:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-data:\n    fontFamily: JetBrains Mono\n    fontSize: 13px\n    fontWeight: '500'\n    lineHeight: 16px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  container-margin: 24px\n  gutter: 16px\n  cell-padding-x: 12px\n  cell-padding-y: 8px\n  stack-gap: 12px\n  section-gap: 24px\n---\n\n## Brand & Style\n\nThe design system is engineered for the high-stakes environment of logistics and resource planning. It adopts a **Corporate Modern** style with a focus on high information density and \"utilitarian elegance.\" The brand personality is authoritative, precise, and dependable.\n\nThe UI avoids decorative fluff in favor of a structural grid that maximizes screen real estate. The goal is to evoke a sense of total control over complex data sets, using sharp borders and high-contrast elements to ensure readability in fast-paced warehouse or office settings.\n\n## Colors\n\nThe palette is anchored by a deep **Indigo-600** for primary actions, providing a professional and stable focal point. The background uses a very light **Gray-50** to differentiate the canvas from the **White** surfaces where data lives.\n\nStatus colors are distinct and high-chroma to ensure they remain legible at small sizes within data tables. Each status color should be used with a light tinted background (10% opacity) and a solid border for \"Badge\" components to maintain the high-contrast requirement of this design system.\n\n## Typography\n\nThis design system utilizes **Inter** for all UI copy to ensure maximum legibility across different screen resolutions. The hierarchy is tight, with small increments between sizes to accommodate data-heavy layouts.\n\n**JetBrains Mono** is reserved strictly for technical identifiers: SKUs, Invoice numbers, Batch IDs, and quantities. This font choice serves as a visual cue that the information is a unique system identifier, preventing it from being confused with descriptive text.\n\n## Layout & Spacing\n\nThe system follows a **Fluid Grid** model to maximize the utility of wide-screen monitors common in administrative roles. The spacing logic is based on a 4px baseline, but defaults to a compact 8px/12px rhythm for internal element padding to increase information density.\n\nTables and lists should utilize \"Condensed\" view modes where vertical padding is reduced to 4px or 6px, allowing users to view more rows without scrolling. Sidebars are fixed at 240px, while the main content area expands.\n\n## Elevation & Depth\n\nTo maintain a crisp and professional look, this design system minimizes the use of heavy shadows. Instead, it relies on **Low-contrast outlines** and **Tonal layers**. \n\n1.  **Level 0 (Base):** Gray-50 background.\n2.  **Level 1 (Cards/Tables):** White surface with a 1px solid Gray-200 border. No shadow.\n3.  **Level 2 (Popovers/Modals):** White surface with a sharp, 2px Indigo-600 border top and a very subtle, tight shadow (0 4px 6px -1px rgba(0,0,0,0.1)).\n\nThis approach ensures that even when multiple panels are open, the UI remains structural and clear.\n\n## Shapes\n\nThe design system employs **Soft (4px)** corners for standard UI components like buttons and input fields. This slight rounding prevents the interface from feeling \"hostile\" while maintaining the rigid, efficient look of a professional ERP.\n\nFor internal data cells and nested list items, a 0px (sharp) corner is preferred to maintain the alignment of vertical grid lines.\n\n## Components\n\n### Buttons\n- **Primary:** Solid Indigo-600, White text, 4px radius. \n- **Secondary:** White surface, Gray-200 border, Gray-900 text.\n- **Icon-only:** Used for table actions, 32x32px hit area, no border until hover.\n\n### Data Tables\n- Header cells: Gray-50 background, uppercase Label-caps typography, 1px Gray-200 bottom border.\n- Row hover: Subtle Indigo-50 background tint to track data across wide screens.\n- Monospace SKUs: All SKU columns must use `mono-data` tokens.\n\n### Input Fields\n- Height: 36px (Standard) or 32px (Compact).\n- Border: 1px solid Gray-200; changes to 1px solid Indigo-600 on focus with a 2px Indigo-100 outer glow.\n\n### Status Badges\n- Format: Pill-shaped with a 1px border. \n- Styling: The border and text use the status color, while the background uses the status color at 5-10% opacity.\n\n### Additional Components\n- **Data Bar:** A thin horizontal bar used in inventory lists to show stock levels (e.g., Green for in-stock, Red for low-stock).\n- **Sticky Header:** For all data tables, ensuring column titles remain visible during deep scrolls.",
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#4F46E5",
+        "spacingScale": 2,
+        "typography": {
+          "body-base": {
+            "fontFamily": "Inter",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20px"
+          },
+          "body-sm": {
+            "fontFamily": "Inter",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "18px"
+          },
+          "display": {
+            "fontFamily": "Inter",
+            "fontSize": "30px",
+            "fontWeight": "700",
+            "lineHeight": "38px",
+            "letterSpacing": "-0.02em"
+          },
+          "h1": {
+            "fontFamily": "Inter",
+            "fontSize": "24px",
+            "fontWeight": "600",
+            "lineHeight": "32px",
+            "letterSpacing": "-0.01em"
+          },
+          "h2": {
+            "fontFamily": "Inter",
+            "fontSize": "20px",
+            "fontWeight": "600",
+            "lineHeight": "28px",
+            "letterSpacing": "-0.01em"
+          },
+          "h3": {
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+          },
+          "label-caps": {
+            "fontFamily": "Inter",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "16px",
+            "letterSpacing": "0.05em"
+          },
+          "mono-data": {
+            "fontFamily": "JetBrains Mono",
+            "fontSize": "13px",
+            "fontWeight": "500",
+            "lineHeight": "16px"
+          }
+        },
+        "spacing": {
+          "cell-padding-x": "12px",
+          "cell-padding-y": "8px",
+          "container-margin": "24px",
+          "gutter": "16px",
+          "section-gap": "24px",
+          "stack-gap": "12px"
+        }
+      },
+      "screenInstances": [
+        {
+          "id": "068d7d52784e47fdb0ba11073ad25e5c",
+          "sourceScreen": "projects/4822179429399624992/screens/068d7d52784e47fdb0ba11073ad25e5c",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "id": "1f9f831e-623e-4cf0-8084-af8de528eccd",
+          "sourceScreen": "projects/4822179429399624992/screens/10919763534338860172",
+          "y": 691,
+          "width": 512,
+          "height": 377,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "24656aa448a840a587eb460076c807e0",
+          "sourceScreen": "projects/4822179429399624992/screens/24656aa448a840a587eb460076c807e0",
+          "x": 664,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "25bb2d7127c849758ff3ed1da0a33d81",
+          "sourceScreen": "projects/4822179429399624992/screens/25bb2d7127c849758ff3ed1da0a33d81",
+          "x": 6040,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "25bb2d7127c849758ff3ed1da0a33d81",
+          "sourceScreen": "projects/4822179429399624992/screens/25bb2d7127c849758ff3ed1da0a33d81",
+          "x": 6040,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "2db2760fd8de46a1b0a8ccb05cec4254",
+          "sourceScreen": "projects/4822179429399624992/screens/2db2760fd8de46a1b0a8ccb05cec4254",
+          "x": 4738,
+          "y": -1441,
+          "width": 1280,
+          "height": 1362
+        },
+        {
+          "id": "699e2e688c2e4b5eab7519232b94b8db",
+          "sourceScreen": "projects/4822179429399624992/screens/699e2e688c2e4b5eab7519232b94b8db",
+          "x": 644,
+          "y": -1128,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "8418c2115d484f83bdb88529013ad7d0",
+          "sourceScreen": "projects/4822179429399624992/screens/8418c2115d484f83bdb88529013ad7d0",
+          "x": 2031,
+          "y": -1693,
+          "width": 1280,
+          "height": 1546
+        },
+        {
+          "id": "93348ea098724d0688600aa3009021a1",
+          "sourceScreen": "projects/4822179429399624992/screens/93348ea098724d0688600aa3009021a1",
+          "x": 4696,
+          "width": 1280,
+          "height": 1163
+        },
+        {
+          "id": "9519ce4ba73146debbd8acccac0b69cb",
+          "sourceScreen": "projects/4822179429399624992/screens/9519ce4ba73146debbd8acccac0b69cb",
+          "x": 3352,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "assets-6322148ee7184263a4377ee280bd33bd-1777005204107",
+          "x": 64,
+          "y": 1419,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/6322148ee7184263a4377ee280bd33bd",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "assets-7996778946945632583-1776999395601",
+          "x": 2405,
+          "y": 1802,
+          "width": 960,
+          "height": 540,
+          "hidden": true,
+          "sourceAsset": "assets/7996778946945632583",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "assets-b200d7abe65c4494abba175990d39b8b-1776999307359",
+          "x": -1024,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/b200d7abe65c4494abba175990d39b8b",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "b2ad1ab03d0e4d808f727fdda153827f",
+          "sourceScreen": "projects/4822179429399624992/screens/b2ad1ab03d0e4d808f727fdda153827f",
+          "x": 2008,
+          "width": 1280,
+          "height": 1075
+        },
+        {
+          "id": "b5259ddd1711479f9bb7d1d1f4a453c8",
+          "sourceScreen": "projects/4822179429399624992/screens/b5259ddd1711479f9bb7d1d1f4a453c8",
+          "x": 3365,
+          "y": -1224,
+          "width": 1280,
+          "height": 1095
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/14682950464745656196",
+      "title": "ZMD Product Landing Page Redesign",
+      "visibility": "PRIVATE",
+      "createTime": "2026-04-17T04:16:23.704762Z",
+      "updateTime": "2026-04-17T04:37:44.342816Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/14682950464745656196/files/1560137145ff4c53a9fb5997d56749a2",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugAyWXQGtHHUQWNXmE8Pheg0Na9iTFldc2B-LghIg3fp2UsCsksZsiykB9CEjOwMvzUCEK-xJAiA4__UDFxDJ-_B_y3X-a5jdIiXWb-ZeS_vtk5VT1Yc1z4fxOOQT0-BQsHUKh1ra3xQOkmhW5bXMpVbS0yd28RouTgUA8wIoGsblxVSE7ddZl1jVPQP_Jyp1qDQuJPxIPyH8Z5zf0LmPKZR1-LKIPvUpl7fZa7NrgS-_eC4y_c8IjrQgpY"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#135bec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "056a58152bf34310b356f090b8bfa5bf",
+          "sourceScreen": "projects/14682950464745656196/screens/056a58152bf34310b356f090b8bfa5bf",
+          "x": 2146,
+          "y": 1109,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "065706a316a74a95a31e85fbc25b7be5",
+          "sourceScreen": "projects/14682950464745656196/screens/065706a316a74a95a31e85fbc25b7be5",
+          "x": 5376,
+          "y": 1536,
+          "width": 544,
+          "height": 1983,
+          "hidden": true
+        },
+        {
+          "id": "26b714f192064896957ebe1de51c3b25",
+          "sourceScreen": "projects/14682950464745656196/screens/26b714f192064896957ebe1de51c3b25",
+          "x": 1344,
+          "y": 1536,
+          "width": 544,
+          "height": 1983,
+          "hidden": true
+        },
+        {
+          "id": "4816e0be4b1d4545a0aac36eb20e4363",
+          "sourceScreen": "projects/14682950464745656196/screens/4816e0be4b1d4545a0aac36eb20e4363",
+          "x": 2076,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "514ddb7c93794f2c8ccb009cbe94b317",
+          "sourceScreen": "projects/14682950464745656196/screens/514ddb7c93794f2c8ccb009cbe94b317",
+          "x": 2177,
+          "y": 869,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "538a61e9f7774bd4a74decf83d792535",
+          "sourceScreen": "projects/14682950464745656196/screens/538a61e9f7774bd4a74decf83d792535",
+          "x": 11887,
+          "y": -834,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "54946b89-7524-4fb3-8927-4a7002bb6db5",
+          "sourceScreen": "projects/14682950464745656196/screens/17614434235004273506",
+          "x": 2053,
+          "y": -372,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "57cbf4ce0f1445f5a657bc86c3a50aec",
+          "sourceScreen": "projects/14682950464745656196/screens/57cbf4ce0f1445f5a657bc86c3a50aec",
+          "x": 14575,
+          "y": -834,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "5990fa05fb7f48d6bab212f8cf013c95",
+          "sourceScreen": "projects/14682950464745656196/screens/5990fa05fb7f48d6bab212f8cf013c95",
+          "y": 1536,
+          "width": 1280,
+          "height": 4665,
+          "hidden": true
+        },
+        {
+          "id": "5ffce38d51844df5ac8ea869a9075731",
+          "sourceScreen": "projects/14682950464745656196/screens/5ffce38d51844df5ac8ea869a9075731",
+          "x": 4814,
+          "y": 19,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "6bf39d5e215b406799e998d7200410a4",
+          "sourceScreen": "projects/14682950464745656196/screens/6bf39d5e215b406799e998d7200410a4",
+          "x": 2132,
+          "y": 19,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "77cdecaca547487a9d7cb753da678466",
+          "sourceScreen": "projects/14682950464745656196/screens/77cdecaca547487a9d7cb753da678466",
+          "x": 10543,
+          "y": -834,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "905b24ea05bf4ab68ea2f6f5198ca6ba",
+          "sourceScreen": "projects/14682950464745656196/screens/905b24ea05bf4ab68ea2f6f5198ca6ba",
+          "x": 732,
+          "width": 1408,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "91f13a2e-e0d7-403e-9d04-7b27c2f6fcad",
+          "sourceScreen": "projects/14682950464745656196/screens/14173907878010015810",
+          "width": 668,
+          "height": 1280,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "9bd80c12-b2e0-4d78-8941-750813d981db",
+          "sourceScreen": "projects/14682950464745656196/screens/17614434235004275664",
+          "x": 2088,
+          "y": -2615,
+          "width": 1191,
+          "height": 1683,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "9bf8556b-bf31-4154-a3f9-978f7a683e52",
+          "sourceScreen": "projects/14682950464745656196/screens/17614434235004272860",
+          "x": -605,
+          "y": -1918,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "a4ddf9bc58254666bce978ca76730d79",
+          "sourceScreen": "projects/14682950464745656196/screens/a4ddf9bc58254666bce978ca76730d79",
+          "x": 2146,
+          "y": 25,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "a7865b21c8804f1b9c04679cbca7670e",
+          "sourceScreen": "projects/14682950464745656196/screens/a7865b21c8804f1b9c04679cbca7670e",
+          "x": 4032,
+          "y": 1536,
+          "width": 544,
+          "height": 1983,
+          "hidden": true
+        },
+        {
+          "id": "b23ffe8362524886b520f39236089aed",
+          "sourceScreen": "projects/14682950464745656196/screens/b23ffe8362524886b520f39236089aed",
+          "x": 700,
+          "y": 909,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "b83bdf0af57a45fa9ce3cf158ef8a90a",
+          "sourceScreen": "projects/14682950464745656196/screens/b83bdf0af57a45fa9ce3cf158ef8a90a",
+          "x": 740,
+          "y": 885,
+          "width": 1280,
+          "height": 4614,
+          "hidden": true
+        },
+        {
+          "id": "b9d8147878124a9f8247a9c3550c8744",
+          "sourceScreen": "projects/14682950464745656196/screens/b9d8147878124a9f8247a9c3550c8744",
+          "x": 2688,
+          "y": 1536,
+          "width": 544,
+          "height": 1983,
+          "hidden": true
+        },
+        {
+          "id": "bda5c89455ed4ac092cff0f337be6f47",
+          "sourceScreen": "projects/14682950464745656196/screens/bda5c89455ed4ac092cff0f337be6f47",
+          "x": 4974,
+          "y": 885,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "c3a31129ed9d409caac16df97750df20",
+          "sourceScreen": "projects/14682950464745656196/screens/c3a31129ed9d409caac16df97750df20",
+          "x": 4847,
+          "y": 19,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "c75fb56e2f7a4bb0b2d93c698ba2ce38",
+          "sourceScreen": "projects/14682950464745656196/screens/c75fb56e2f7a4bb0b2d93c698ba2ce38",
+          "x": 10306,
+          "y": 9,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "c97cf04998584ab3a688f54344b61cd0",
+          "sourceScreen": "projects/14682950464745656196/screens/c97cf04998584ab3a688f54344b61cd0",
+          "x": -901,
+          "y": 1818,
+          "width": 768,
+          "height": 1376
+        },
+        {
+          "id": "d67bd066e1b8407b8029eaf9ac2cecd4",
+          "sourceScreen": "projects/14682950464745656196/screens/d67bd066e1b8407b8029eaf9ac2cecd4",
+          "x": 712,
+          "y": 19,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "defb8fc9-024c-44dd-a9d1-f12313c49968",
+          "sourceScreen": "projects/14682950464745656196/screens/17614434235004274152",
+          "x": 724,
+          "y": -367,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "df8184b4-3cbb-4c57-9b4b-ec34f8af48f2",
+          "sourceScreen": "projects/14682950464745656196/screens/17614434235004276310",
+          "x": 712,
+          "y": -2258,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "eaa7ba22d7684718a293aadbb7afd3bc",
+          "sourceScreen": "projects/14682950464745656196/screens/eaa7ba22d7684718a293aadbb7afd3bc",
+          "x": 4814,
+          "y": 1109,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "fe00609e8371410aaa194e9d58e4d592",
+          "sourceScreen": "projects/14682950464745656196/screens/fe00609e8371410aaa194e9d58e4d592",
+          "x": 13231,
+          "y": -834,
+          "width": 1408,
+          "height": 768,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/4527942771463920393",
+      "title": "Dual Lens Camera Solution",
+      "visibility": "PRIVATE",
+      "createTime": "2026-04-16T17:28:04.595112Z",
+      "updateTime": "2026-04-16T17:42:18.114107Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/4527942771463920393/files/201c6a9bf35f43ed9665802b5cad08fe",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ughi9n6CFsC_gac7c0c9lfn5qkZ4twn-wWXyM5EXXPUkskxteYz7J_V75F_RjIhH3APt40rg1oifWVH8GtOwYIik3oJ53V-SFB7fw38ZcONfDaP6sWVt915vcF37JPXw9gHD30tP1Q1N2nUoocQKmgeAVY0_m9_6feR-3rMRzzeddz4-cEzbkD3e6EQnyLpBQ8CUW8Q6Ds3EFvBc70S3rAYDjC98N6yJ7RdzKO0hKuwHiSvUgASxpy28zQ"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_FOUR",
+        "customColor": "#ED1C24",
+        "headlineFont": "INTER",
+        "bodyFont": "INTER",
+        "labelFont": "SPACE_GROTESK",
+        "namedColors": {
+          "background": "#fcf9f8",
+          "error": "#ba1a1a",
+          "error_container": "#ffdad6",
+          "inverse_on_surface": "#f3f0ef",
+          "inverse_primary": "#ffb4ab",
+          "inverse_surface": "#313030",
+          "on_background": "#1c1b1b",
+          "on_error": "#ffffff",
+          "on_error_container": "#93000a",
+          "on_primary": "#ffffff",
+          "on_primary_container": "#fffbff",
+          "on_primary_fixed": "#410002",
+          "on_primary_fixed_variant": "#93000d",
+          "on_secondary": "#ffffff",
+          "on_secondary_container": "#636262",
+          "on_secondary_fixed": "#1c1b1b",
+          "on_secondary_fixed_variant": "#474746",
+          "on_surface": "#1c1b1b",
+          "on_surface_variant": "#5e3f3c",
+          "on_tertiary": "#ffffff",
+          "on_tertiary_container": "#fefcfc",
+          "on_tertiary_fixed": "#1b1c1c",
+          "on_tertiary_fixed_variant": "#474747",
+          "outline": "#936e6a",
+          "outline_variant": "#e8bcb7",
+          "primary": "#bb0013",
+          "primary_container": "#e71520",
+          "primary_fixed": "#ffdad6",
+          "primary_fixed_dim": "#ffb4ab",
+          "secondary": "#5f5e5e",
+          "secondary_container": "#e2dfde",
+          "secondary_fixed": "#e5e2e1",
+          "secondary_fixed_dim": "#c8c6c5",
+          "surface": "#fcf9f8",
+          "surface_bright": "#fcf9f8",
+          "surface_container": "#f0eded",
+          "surface_container_high": "#eae7e7",
+          "surface_container_highest": "#e5e2e1",
+          "surface_container_low": "#f6f3f2",
+          "surface_container_lowest": "#ffffff",
+          "surface_dim": "#dcd9d9",
+          "surface_tint": "#c00014",
+          "surface_variant": "#e5e2e1",
+          "tertiary": "#5c5c5c",
+          "tertiary_container": "#757474",
+          "tertiary_fixed": "#e4e2e2",
+          "tertiary_fixed_dim": "#c8c6c6"
+        },
+        "designMd": "# The Digital Bastion: A Design System for Industrial Excellence\n\n## 1. Overview & Creative North Star\nThe Creative North Star for this design system is **\"Precision Brutalism.\"** In the world of high-end security and surveillance, the interface must mirror the hardware: robust, unyielding, and technically superior. We are moving away from the \"friendly SaaS\" aesthetic toward an editorial, high-tech industrialism.\n\nThis system breaks the \"template\" look by utilizing heavy asymmetric layouts, large-scale typography that bleeds off the grid, and a sophisticated layering of dark tones. By treating the screen as a high-definition monitor rather than a webpage, we create a sense of authoritative surveillance and technical mastery.\n\n---\n\n## 2. Colors & Atmospheric Depth\nOur palette is rooted in high-contrast \"Command Center\" tones. The primary red is not used for decoration; it is used for **Action and Alert.**\n\n### The Palette (Material Design Tokens)\n- **Primary (`#bb0013`):** The pulse of the system. Reserved for critical CTAs and active states.\n- **Surface Tiers:**\n    - `surface`: `#fcf9f8` (The canvas)\n    - `surface-container-low`: `#f6f3f2` (Secondary sections)\n    - `surface-container-high`: `#eae7e7` (Elevated modules)\n- **Neutral/On-Surface:** `on-surface` (`#1c1b1b`) and `secondary` (`#5f5e5e`) provide the industrial charcoal backbone.\n\n### The \"No-Line\" Rule\nTraditional 1px borders are strictly prohibited for sectioning. Structural boundaries must be defined through **Background Color Shifts**. To separate a technical spec list from a hero image, transition from `surface` to `surface-container-low`. This creates a seamless, architectural feel.\n\n### The Glass & Gradient Rule\nFor the flagship Dual Lens Camera showcase, utilize **Glassmorphism**. Floating specification overlays should use a semi-transparent `surface` color with a `20px` backdrop-blur. \n*   **Signature Texture:** Use a subtle linear gradient from `primary` (`#bb0013`) to `primary-container` (`#e71520`) on large action buttons to simulate the metallic sheen of industrial hardware.\n\n---\n\n## 3. Typography: The Editorial Tech-Stack\nWe utilize a dual-font system to balance technical data with high-impact marketing.\n\n- **Display & Headline (Inter):** Set with tight tracking (-2%) and bold weights. This is our \"Industrial\" voice—authoritative and clean. \n    - *Example:* Use `display-lg` (3.5rem) for product names to dominate the viewport.\n- **Labels & Technical Data (Space Grotesk):** This secondary font adds a \"monospaced\" high-tech feel to technical specs and camera metadata.\n- **Body (Inter):** Highly legible, optimized for long-form technical documentation.\n\nThe hierarchy is intentionally exaggerated. Large headlines sit adjacent to small, precise labels to create a \"Dashboard\" aesthetic found in professional surveillance software.\n\n---\n\n## 4. Elevation & Depth: Tonal Layering\nWe reject drop shadows in favor of **Tonal Stacking**.\n\n- **The Layering Principle:** Depth is achieved by placing a `surface-container-lowest` card on top of a `surface-container-low` section. This creates a \"milled\" effect, as if the UI is carved out of solid material.\n- **Ambient Shadows:** Only used for \"floating\" elements like modals. Use a `32px` blur at `6%` opacity, using a tinted version of `on-surface` to ensure the shadow feels like a natural light occlusion rather than a digital effect.\n- **The \"Ghost Border\" Fallback:** If a divider is required for complex data tables, use `outline-variant` at **15% opacity**. It should be felt, not seen.\n\n---\n\n## 5. Components\n\n### Buttons: The Tactile Trigger\n- **Primary:** Sharp edges (`0.25rem` radius). Solid `primary` fill. No border. On hover, use a slight vertical lift and a glow effect using a `primary` ambient shadow.\n- **Secondary:** Transparent background with a \"Ghost Border.\"\n- **Tertiary:** Text-only, using `label-md` in all-caps for a specialized military-spec look.\n\n### Technical Data Tables\n- **Styling:** Forbid divider lines. Use alternating row fills (`surface` and `surface-container-low`).\n- **Typography:** Use `label-md` (Space Grotesk) for headers to emphasize the \"data-heavy\" nature of security hardware.\n\n### Product Detail Chips\n- **Style:** Rectangular with `sm` rounding (`0.125rem`). Used for \"4K Resolution,\" \"Night Vision,\" etc. Use `surface-container-highest` with `on-surface` text.\n\n### High-Impact Inputs\n- **Text Fields:** Abandon the four-sided box. Use a bottom-only `outline-variant` border that thickens to `2px` `primary` on focus. This mimics professional drafting software.\n\n### The \"Surveillance Viewport\" (Custom Component)\nA container specifically for product imagery. It features \"corner-only\" ghost borders (L-shapes at the four corners) to simulate a camera viewfinder.\n\n---\n\n## 6. Do’s and Don’ts\n\n### Do:\n- **Do** use intentional asymmetry. Place a product image off-center and let the `display-lg` text overlap its edge.\n- **Do** lean into \"Dead Space.\" Use generous padding (`xl` spacing) to make the technical content feel premium and curated.\n- **Do** use high-contrast transitions. A pure white section followed by a deep charcoal (`inverse-surface`) section creates a high-impact rhythmic shift.\n\n### Don’t:\n- **Don't** use standard \"web-safe\" rounded corners. Stick to the `0.25rem` (4px) scale to maintain the industrial, sharp-edged brand identity.\n- **Don't** use generic icons. Use thin-stroke, geometric iconography that matches the weight of the `label-sm` typography.\n- **Don't** use dividers between list items. Use the Spacing Scale to create \"Vertical Rhythm\" instead. If content is related, group it; if it's not, move it 48px away.\n\n---\n\n## 7. Roundedness Scale\n| Token | Value | Application |\n| :--- | :--- | :--- |\n| **none** | 0px | Hard industrial edges, hero containers |\n| **sm** | 0.125rem | Data chips, small tags |\n| **DEFAULT**| 0.25rem | Primary buttons, cards, input fields |\n| **xl** | 0.75rem | Floating glass overlays (softens the tech) |\n| **full** | 9999px | Notification badges only |\n\n---\n\n*This design system is a living framework. It is designed to scale from mobile configuration apps to massive desktop control centers, maintaining a singular voice of industrial precision.*",
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#ED1C24",
+        "overrideSecondaryColor": "#1A1A1A",
+        "overrideTertiaryColor": "#545454",
+        "overrideNeutralColor": "#1A1A1A",
+        "spacingScale": 2
+      },
+      "screenInstances": [
+        {
+          "id": "27d09728-8382-4231-88aa-dc540cb79404",
+          "sourceScreen": "projects/4527942771463920393/screens/16283413753801919280",
+          "y": 2806,
+          "width": 1280,
+          "height": 2349,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "4318f621-5fad-4181-a3ea-03b6810dd785",
+          "sourceScreen": "projects/4527942771463920393/screens/4024776147918219244",
+          "x": 2559,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "51e88be5-0381-4f53-8944-801216a3489a",
+          "sourceScreen": "projects/4527942771463920393/screens/10145108549129744205",
+          "x": -94,
+          "y": 8929,
+          "width": 1280,
+          "height": 2349,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "5e468bffa3de4696a5bfe996ca1404ed",
+          "sourceScreen": "projects/4527942771463920393/screens/5e468bffa3de4696a5bfe996ca1404ed",
+          "x": 5422,
+          "y": 2797,
+          "width": 1280,
+          "height": 2326,
+          "hidden": true
+        },
+        {
+          "id": "60258b495d564258810725a233590bb0",
+          "sourceScreen": "projects/4527942771463920393/screens/60258b495d564258810725a233590bb0",
+          "x": 4200,
+          "y": 2797,
+          "width": 1280,
+          "height": 2275,
+          "hidden": true
+        },
+        {
+          "id": "6239a357-f686-4307-9d1d-f7e12f15fe18",
+          "sourceScreen": "projects/4527942771463920393/screens/4024776147918220782",
+          "x": 3863,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "8afac71297d94019a0880da69929295d",
+          "sourceScreen": "projects/4527942771463920393/screens/8afac71297d94019a0880da69929295d",
+          "x": 1390,
+          "y": 2797,
+          "width": 1280,
+          "height": 2326
+        },
+        {
+          "id": "927c36524ced4363b54df51cd8e3eecf",
+          "sourceScreen": "projects/4527942771463920393/screens/927c36524ced4363b54df51cd8e3eecf",
+          "x": 12672,
+          "y": 2806,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": "a17708808cb24784819c1687a37c73a7",
+          "sourceScreen": "projects/4527942771463920393/screens/a17708808cb24784819c1687a37c73a7",
+          "x": 2734,
+          "y": 2797,
+          "width": 1280,
+          "height": 2137
+        },
+        {
+          "id": "aab947e13524428894a320a6599c86f6",
+          "sourceScreen": "projects/4527942771463920393/screens/aab947e13524428894a320a6599c86f6",
+          "x": 17262,
+          "y": 2806,
+          "width": 1280,
+          "height": 5208
+        },
+        {
+          "id": "assets-e273ae5b37c442d19e62bf9f872a19b5-1776360561336",
+          "x": 64,
+          "y": 2010,
+          "width": 960,
+          "height": 540,
+          "hidden": true,
+          "sourceAsset": "assets/e273ae5b37c442d19e62bf9f872a19b5",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "ba634d5e-d650-46e1-989e-f28b13a30fc9",
+          "sourceScreen": "projects/4527942771463920393/screens/4024776147918220264",
+          "width": 1191,
+          "height": 1683,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "d06d8f18c6e04de094f17e42a8ffb2fe",
+          "sourceScreen": "projects/4527942771463920393/screens/d06d8f18c6e04de094f17e42a8ffb2fe",
+          "x": 13760,
+          "y": 2806,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": "d077fe68-69f4-47d3-90d4-33df0b75d58e",
+          "sourceScreen": "projects/4527942771463920393/screens/4024776147918217706",
+          "x": 1255,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "d11cb2e3dd504b7f986c0cd4dcd0ac89",
+          "sourceScreen": "projects/4527942771463920393/screens/d11cb2e3dd504b7f986c0cd4dcd0ac89",
+          "x": 15936,
+          "y": 2806,
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": "ec89ed9d408a4bf487168142ff24b7f6",
+          "sourceScreen": "projects/4527942771463920393/screens/ec89ed9d408a4bf487168142ff24b7f6",
+          "x": 8123,
+          "y": 2797,
+          "width": 1280,
+          "height": 2326,
+          "hidden": true
+        },
+        {
+          "id": "ed22f5f359d444aa9d232d50a96ef756",
+          "sourceScreen": "projects/4527942771463920393/screens/ed22f5f359d444aa9d232d50a96ef756",
+          "x": 1344,
+          "y": 2806,
+          "width": 1280,
+          "height": 1765,
+          "hidden": true
+        },
+        {
+          "id": "f1b7422cc2be435babff4840a77bc2af",
+          "sourceScreen": "projects/4527942771463920393/screens/f1b7422cc2be435babff4840a77bc2af",
+          "x": 18606,
+          "y": 2806,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "f9de01ba-050a-4355-a2a7-70e621e052f7",
+          "sourceScreen": "projects/4527942771463920393/screens/4024776147918218224",
+          "x": 5167,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/9737003383319578153",
+      "title": "ZMD Modern Tech Product Page - PRD",
+      "visibility": "PRIVATE",
+      "createTime": "2026-04-16T16:58:22.095054Z",
+      "updateTime": "2026-04-16T17:26:06.585035Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/9737003383319578153/files/14bfb8fae4714feabe8b45464ee10c92",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujZk_OjzIjv49SWMvNQCnafEKPc-jtwvhhxrhjzDggJSRPZaIW_qCOhpKbH9hIUHvSmG8rqDm9lDbvMOcuZI4EXG9ZjNH6bbWp6p_g0XvipFDiLsGUPeVvJOyh2yEnATJ8q6v7bjaPFLoE58xxA0TUL7gAw30_CqQnd3_O91sUt6NyqBqiI2lGo5ZJ-p2KmlVtRo6i9zDlySZbFPA03tkSJvDVc_BJ01QM2wke4fEXIWZKCpNL9ZNS190M"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "SPACE_GROTESK",
+        "roundness": "ROUND_FOUR",
+        "customColor": "#ee3a3d",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "00bbcd97de7445a1921b33beb517343e",
+          "sourceScreen": "projects/9737003383319578153/screens/00bbcd97de7445a1921b33beb517343e",
+          "x": -1925,
+          "y": 8681,
+          "width": 1280,
+          "height": 4340
+        },
+        {
+          "id": "016ca4449f6b438fb25928c8d2b8836a",
+          "sourceScreen": "projects/9737003383319578153/screens/016ca4449f6b438fb25928c8d2b8836a",
+          "x": 2720,
+          "y": 624,
+          "width": 1280,
+          "height": 1024,
+          "groupId": "e7cb9da0bebf4e2bb6f75b69a920f343"
+        },
+        {
+          "id": "1bed6c6718b1429282007270156822d4",
+          "sourceScreen": "projects/9737003383319578153/screens/1bed6c6718b1429282007270156822d4",
+          "x": 32,
+          "y": 60,
+          "width": 500,
+          "height": 500,
+          "groupId": "8d4d57199db044b78a05e4f446991b78"
+        },
+        {
+          "id": "374dd853f18e40ae8e6777b4b6612723",
+          "sourceScreen": "projects/9737003383319578153/screens/374dd853f18e40ae8e6777b4b6612723",
+          "x": 5408,
+          "y": 624,
+          "width": 1280,
+          "height": 1024,
+          "groupId": "e7cb9da0bebf4e2bb6f75b69a920f343"
+        },
+        {
+          "id": "3ff34b1a-4b73-4487-b0fb-c6042cc5f998",
+          "sourceScreen": "projects/9737003383319578153/screens/13818373023751953470",
+          "width": 1191,
+          "height": 1683,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "4ea23525-4e6c-4036-a99b-7cbf5b46e62e",
+          "sourceScreen": "projects/9737003383319578153/screens/13818373023751950836",
+          "x": 1255,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "5b5a8562-b91e-411d-a70a-80224bad629f",
+          "sourceScreen": "projects/9737003383319578153/screens/13818373023751952298",
+          "x": 2559,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "7adef1c5f0504431a5ec3cdd346b91b6",
+          "sourceScreen": "projects/9737003383319578153/screens/7adef1c5f0504431a5ec3cdd346b91b6",
+          "x": 4064,
+          "y": 624,
+          "width": 1280,
+          "height": 1610,
+          "groupId": "e7cb9da0bebf4e2bb6f75b69a920f343"
+        },
+        {
+          "id": "89af8f38-986f-46c8-a8e9-865a0538f082",
+          "sourceScreen": "projects/9737003383319578153/screens/13818373023751951126",
+          "x": 5167,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "8d4d57199db044b78a05e4f446991b78",
+          "sourceScreen": "projects/9737003383319578153/screens/fake-screen-group-8d4d57199db044b78a05e4f446991b78",
+          "y": 2010,
+          "width": 6712,
+          "height": 2702,
+          "label": "Group",
+          "hidden": true,
+          "groupName": "Group",
+          "type": "GROUP_INSTANCE"
+        },
+        {
+          "id": "9c935922-a6e4-40a6-ab4e-8c936ba945c0",
+          "sourceScreen": "projects/9737003383319578153/screens/13818373023751953760",
+          "x": 3863,
+          "width": 1240,
+          "height": 1754,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "ab9dc90d584948a798d98d8cdfa07438",
+          "sourceScreen": "projects/9737003383319578153/screens/ab9dc90d584948a798d98d8cdfa07438",
+          "x": 2720,
+          "y": 624,
+          "width": 1280,
+          "height": 1174,
+          "groupId": "8d4d57199db044b78a05e4f446991b78"
+        },
+        {
+          "id": "assets-9ffc1d02ff43420fa8e17fc7a655cb39-1776359450516",
+          "x": -978,
+          "y": 2932,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/9ffc1d02ff43420fa8e17fc7a655cb39",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "b2370a82253d4be5b0ded2199f3ea3ca",
+          "sourceScreen": "projects/9737003383319578153/screens/b2370a82253d4be5b0ded2199f3ea3ca",
+          "x": 1376,
+          "y": 624,
+          "width": 1280,
+          "height": 1024,
+          "groupId": "8d4d57199db044b78a05e4f446991b78"
+        },
+        {
+          "id": "b76b558fcb1b474ebc0d1073958a82f9",
+          "sourceScreen": "projects/9737003383319578153/screens/b76b558fcb1b474ebc0d1073958a82f9",
+          "x": -581,
+          "y": 8681,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "c8fae798-12f3-46e5-9ee1-bae8f32f84e7",
+          "sourceScreen": "projects/9737003383319578153/screens/2309280676531876633",
+          "x": 1344,
+          "y": 4976,
+          "width": 1453,
+          "height": 4299,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "d27ab7ec32e64080ac13cc727e2cb98b",
+          "sourceScreen": "projects/9737003383319578153/screens/d27ab7ec32e64080ac13cc727e2cb98b",
+          "x": 1376,
+          "y": 624,
+          "width": 1280,
+          "height": 1024,
+          "groupId": "e7cb9da0bebf4e2bb6f75b69a920f343"
+        },
+        {
+          "id": "d4e14177fed344e98b58943c4d50fcb3",
+          "sourceScreen": "projects/9737003383319578153/screens/d4e14177fed344e98b58943c4d50fcb3",
+          "x": 5408,
+          "y": 624,
+          "width": 1280,
+          "height": 1024,
+          "groupId": "8d4d57199db044b78a05e4f446991b78"
+        },
+        {
+          "id": "dd5837e1e5314a4ba0e563026a638287",
+          "sourceScreen": "projects/9737003383319578153/screens/dd5837e1e5314a4ba0e563026a638287",
+          "x": 4064,
+          "y": 624,
+          "width": 1280,
+          "height": 2054,
+          "groupId": "8d4d57199db044b78a05e4f446991b78"
+        },
+        {
+          "id": "e7cb9da0bebf4e2bb6f75b69a920f343",
+          "sourceScreen": "projects/9737003383319578153/screens/fake-screen-group-e7cb9da0bebf4e2bb6f75b69a920f343",
+          "x": 1344,
+          "y": 9531,
+          "width": 6712,
+          "height": 2258,
+          "label": "Group",
+          "hidden": true,
+          "groupName": "Group",
+          "type": "GROUP_INSTANCE"
+        },
+        {
+          "id": "eac9953eb7a64d0f80517b1dc3c7e65d",
+          "sourceScreen": "projects/9737003383319578153/screens/eac9953eb7a64d0f80517b1dc3c7e65d",
+          "x": 32,
+          "y": 624,
+          "width": 1280,
+          "height": 1024,
+          "groupId": "8d4d57199db044b78a05e4f446991b78"
+        },
+        {
+          "id": "f15ff75c986243b6854a8cbf43929417",
+          "sourceScreen": "projects/9737003383319578153/screens/f15ff75c986243b6854a8cbf43929417",
+          "x": 32,
+          "y": 60,
+          "width": 500,
+          "height": 500,
+          "groupId": "e7cb9da0bebf4e2bb6f75b69a920f343"
+        },
+        {
+          "id": "f3f9f515207f434797c62f36cf5ea13e",
+          "sourceScreen": "projects/9737003383319578153/screens/f3f9f515207f434797c62f36cf5ea13e",
+          "x": 32,
+          "y": 624,
+          "width": 1280,
+          "height": 1024,
+          "groupId": "e7cb9da0bebf4e2bb6f75b69a920f343"
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/6576751348859225547",
+      "title": "Aesthetic Clinic Landing Page",
+      "visibility": "PRIVATE",
+      "createTime": "2026-04-09T10:48:19.254811Z",
+      "updateTime": "2026-04-09T10:55:21.131870Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/6576751348859225547/files/f602cee735454546a76ba292393c1cb4",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhxzq9Gzz2h3HZRTeQqAc4v2bLwHT-_Vj1JhW2wFOOu_Oyxox0U09NB-9IqZqeh1amlK4KaV7dOCWYtLK41jB2p1tW2ikg3CxdYzxg49qOQ6doBEEbWlXSGTkvh9j1Dxstn9TOq3mbUSyhbp74IBUbrrOdycls8BSTdBZ4tLBFtSW3Hs5orRDJBu8xeUif5YXWTlmPAPkrhdCGnOb3quyou8shy5DfCg6eRWinc7wEJWNyfqFq2UTS8Gw"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#137fec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "00808eaac49741c0b815e2138c8b4e52",
+          "sourceScreen": "projects/6576751348859225547/screens/00808eaac49741c0b815e2138c8b4e52",
+          "x": 8434,
+          "y": -371,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "04608301-f9dd-4660-b75f-d4e8cde799f1",
+          "sourceScreen": "projects/6576751348859225547/screens/8314731819618662123",
+          "x": -37,
+          "y": -378,
+          "width": 1275,
+          "height": 4896,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "0f700f84a95240f49b28dce436c4e6c1",
+          "sourceScreen": "projects/6576751348859225547/screens/0f700f84a95240f49b28dce436c4e6c1",
+          "x": 7090,
+          "y": -371,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "11a9f9ff2cab403aaf6c96e6f64eacab",
+          "sourceScreen": "projects/6576751348859225547/screens/11a9f9ff2cab403aaf6c96e6f64eacab",
+          "x": 10596,
+          "y": -354,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "166297d6cef64931ab1f1d507b59d4ac",
+          "sourceScreen": "projects/6576751348859225547/screens/166297d6cef64931ab1f1d507b59d4ac",
+          "x": 2226,
+          "y": -371,
+          "width": 768,
+          "height": 1376
+        },
+        {
+          "id": "1696b071c3994ade81f6e2d6ce5f8375",
+          "sourceScreen": "projects/6576751348859225547/screens/1696b071c3994ade81f6e2d6ce5f8375",
+          "x": 3056,
+          "y": -371,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "54f03e5eb4a8413f89f21c58965ed0f9",
+          "sourceScreen": "projects/6576751348859225547/screens/54f03e5eb4a8413f89f21c58965ed0f9",
+          "x": 3058,
+          "y": -371,
+          "width": 1408,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "785938ff0706403d84637fd5bd8d16fd",
+          "sourceScreen": "projects/6576751348859225547/screens/785938ff0706403d84637fd5bd8d16fd",
+          "x": 4408,
+          "y": -378,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "840da50277614c358d6f6f69bcd09fb9",
+          "sourceScreen": "projects/6576751348859225547/screens/840da50277614c358d6f6f69bcd09fb9",
+          "x": 15661,
+          "y": -378,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "9cfd59d465684f9890f55b8f8e3017ce",
+          "sourceScreen": "projects/6576751348859225547/screens/9cfd59d465684f9890f55b8f8e3017ce",
+          "x": 4402,
+          "y": -371,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "b692ad2165b94975adb428d3f6ca38e3",
+          "sourceScreen": "projects/6576751348859225547/screens/b692ad2165b94975adb428d3f6ca38e3",
+          "x": 3064,
+          "y": -378,
+          "width": 1280,
+          "height": 2701
+        },
+        {
+          "id": "d8fd5267c2b04459b4ac3850c0a417ba",
+          "sourceScreen": "projects/6576751348859225547/screens/d8fd5267c2b04459b4ac3850c0a417ba",
+          "x": 11295,
+          "y": -378,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "e01c2cd96af1470eb5bf5f24f29f386f",
+          "sourceScreen": "projects/6576751348859225547/screens/e01c2cd96af1470eb5bf5f24f29f386f",
+          "x": 2221,
+          "y": -378,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "f402154a75fe4a13afe0007ad1bf8ee0",
+          "sourceScreen": "projects/6576751348859225547/screens/f402154a75fe4a13afe0007ad1bf8ee0",
+          "x": 1389,
+          "y": -378,
+          "width": 768,
+          "height": 1376
+        },
+        {
+          "id": "f9430519625c4420bce62bc869b46fd8",
+          "sourceScreen": "projects/6576751348859225547/screens/f9430519625c4420bce62bc869b46fd8",
+          "x": 11444,
+          "y": -348,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/7840417515226993639",
+      "title": "VConnectTech Modern Landing Page",
+      "visibility": "PRIVATE",
+      "createTime": "2026-04-03T05:03:16.907505Z",
+      "updateTime": "2026-04-03T05:20:11.894664Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/7840417515226993639/files/d0ee7ccb87a04f4d9785da550aa675b3",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujr1D99YDAibX8aj81r9eVWBRuXG1gZmUBieyDvVnaDYJfDw_u_ee83WtIWJH2zt_Wi8OOGkNesuJPsgWQIIZPrt_Up5X72qKK77_yB9_VmjpjvOWEUUoVStyXGw6P3Zbgpx3DKCoxbbUOPkorhF7Ic9TDMGONligV0rvgCcFopoU-fMDGDVsAkfJ9xJEw4h4FE9x21TO-1YPxA-pSTnUz3mzOvkA9amLv2uJgdzwk_RqWajS_mFiU-5J4"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#135bec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "2958a401-e887-40db-87d4-b33e1c374be6",
+          "sourceScreen": "projects/7840417515226993639/screens/18064167782229159351",
+          "x": -637,
+          "y": 1170,
+          "width": 1280,
+          "height": 674,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "3734854d384b44e7989511e5b818eab7",
+          "sourceScreen": "projects/7840417515226993639/screens/3734854d384b44e7989511e5b818eab7",
+          "x": -3318,
+          "y": 365,
+          "width": 1307,
+          "height": 5020
+        },
+        {
+          "id": "54f7c11a9793418ea55c13ce3654e905",
+          "sourceScreen": "projects/7840417515226993639/screens/54f7c11a9793418ea55c13ce3654e905",
+          "x": 1762,
+          "width": 1408,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "58fa56b10c1243fd9f6d2257a7cf95ea",
+          "sourceScreen": "projects/7840417515226993639/screens/58fa56b10c1243fd9f6d2257a7cf95ea",
+          "x": -1953,
+          "y": 365,
+          "width": 1280,
+          "height": 4335
+        },
+        {
+          "id": "72b59664-3021-4ef8-a7c7-f45898e9f119",
+          "sourceScreen": "projects/7840417515226993639/screens/12444011395672767245",
+          "x": -637,
+          "y": 365,
+          "width": 1280,
+          "height": 674,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "89da93553c804b18afbd404e33bc2aac",
+          "sourceScreen": "projects/7840417515226993639/screens/89da93553c804b18afbd404e33bc2aac",
+          "x": -1953,
+          "y": -49,
+          "width": 768,
+          "height": 1376,
+          "hidden": true
+        },
+        {
+          "id": "assets-8ce07506292a49e9a6363b8ac401be9c-1775192903475",
+          "x": -1948,
+          "y": 4845,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/8ce07506292a49e9a6363b8ac401be9c",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "assets-b516c967c8c841ea8c9ec994974ac736-1775192764853",
+          "x": -1953,
+          "y": 1483,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/b516c967c8c841ea8c9ec994974ac736",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/16152203455316141232",
+      "title": "Appointments Redesign",
+      "visibility": "PRIVATE",
+      "createTime": "2026-03-29T08:52:20.297732Z",
+      "updateTime": "2026-03-29T09:32:55.079162Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/16152203455316141232/files/77d5a2c9e4f1428e96674983306012e8",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugrhKv7f9afItk7OWsmbgEqbX2j0zLISeyId5eK-b4XqLLFPV_f_KiRoNUDT-R8PgNcDXczckS9Q1MZaPL8TQ6ZGVJOFZPTYPYC1vFeaZ7NdpDgNes5JPMx1yc03IalJ1t36rAm7Z3skHYYODXuDoNo38lju3qYfiBidjH94QX8nFCSdj_0tQempm_7ZdypRLSvRk4a-9lD19hjslEBwDF2680xgOmk1e1nhvoAqGYCuQN9cG9ZCNPzIRxi"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "MANROPE",
+        "roundness": "ROUND_FOUR",
+        "customColor": "#0D9488",
+        "headlineFont": "MANROPE",
+        "bodyFont": "INTER",
+        "labelFont": "INTER",
+        "namedColors": {
+          "background": "#f8f9ff",
+          "error": "#a83836",
+          "error_container": "#fa746f",
+          "error_dim": "#67040d",
+          "inverse_on_surface": "#8e9eb7",
+          "inverse_primary": "#a7fef3",
+          "inverse_surface": "#000f21",
+          "on_background": "#05345c",
+          "on_error": "#fff7f6",
+          "on_error_container": "#6e0a12",
+          "on_primary": "#e2fffa",
+          "on_primary_container": "#005c56",
+          "on_primary_fixed": "#004842",
+          "on_primary_fixed_variant": "#006760",
+          "on_secondary": "#e3fff9",
+          "on_secondary_container": "#3d5653",
+          "on_secondary_fixed": "#2b4440",
+          "on_secondary_fixed_variant": "#47605c",
+          "on_surface": "#05345c",
+          "on_surface_variant": "#3d618c",
+          "on_tertiary": "#f2faff",
+          "on_tertiary_container": "#235669",
+          "on_tertiary_fixed": "#084355",
+          "on_tertiary_fixed_variant": "#2e6073",
+          "outline": "#5a7da9",
+          "outline_variant": "#91b4e4",
+          "primary": "#006b63",
+          "primary_container": "#9cf2e8",
+          "primary_dim": "#005e57",
+          "primary_fixed": "#9cf2e8",
+          "primary_fixed_dim": "#8ee4d9",
+          "secondary": "#4b6460",
+          "secondary_container": "#cce8e3",
+          "secondary_dim": "#3f5854",
+          "secondary_fixed": "#cce8e3",
+          "secondary_fixed_dim": "#bedad5",
+          "surface": "#f8f9ff",
+          "surface_bright": "#f8f9ff",
+          "surface_container": "#e5eeff",
+          "surface_container_high": "#dce9ff",
+          "surface_container_highest": "#d2e4ff",
+          "surface_container_low": "#eff4ff",
+          "surface_container_lowest": "#ffffff",
+          "surface_dim": "#c4dcff",
+          "surface_tint": "#006b63",
+          "surface_variant": "#d2e4ff",
+          "tertiary": "#346578",
+          "tertiary_container": "#b6e7fe",
+          "tertiary_dim": "#27596c",
+          "tertiary_fixed": "#b6e7fe",
+          "tertiary_fixed_dim": "#a8d9ef"
+        },
+        "designMd": "# Design System Document\n\n## 1. Overview & Creative North Star\n**Creative North Star: The Clinical Sanctuary**\nIn an industry often defined by sterile, cold interfaces, this design system establishes a new standard for healthcare SaaS. It moves away from the \"grid of lines\" typical of medical software and adopts an editorial philosophy of breathing room and intentional depth. By blending \"Healthcare Trust\" with \"Modern SaaS Elegance,\" we create an environment that feels authoritative yet calming.\n\nThe system breaks the template look through **intentional asymmetry** and **tonal layering**. Instead of hard borders, we use soft background shifts and overlapping surfaces to guide the eye. The interface shouldn't feel like a spreadsheet; it should feel like a premium, physical workspace—composed of layered glass and fine paper—where information is curated, not just displayed.\n\n---\n\n## 2. Colors\nOur palette is rooted in refined teals (`primary`) and expansive neutrals (`surface`). These colors communicate hygiene and precision without the clinical harshness.\n\n### The \"No-Line\" Rule\nStandard 1px borders are strictly prohibited for sectioning. Contrast and containment must be achieved through background color shifts.\n- To separate a sidebar from a main content area, place a `surface-container-low` panel against a `surface` background.\n- Use `surface-container-lowest` for high-priority card elements to create a natural \"lift\" without a single line of stroke.\n\n### Surface Hierarchy & Nesting\nTreat the UI as a physical stack.\n*   **Base:** `background` (#f8f9ff)\n*   **Secondary Zones:** `surface-container` (#e5eeff)\n*   **Actionable Cards:** `surface-container-lowest` (#ffffff)\n*   **Elevated Overlays:** `surface-bright` with 80% opacity and `backdrop-blur`.\n\n### Glass & Gradient Implementation\nMain CTAs and critical data visualizations should utilize subtle linear gradients (e.g., `primary` to `primary-container`). For floating elements like tooltips or modals, use semi-transparent surface colors with a `20px` backdrop blur to create a \"frosted glass\" effect, ensuring the layout feels integrated rather than disconnected.\n\n---\n\n## 3. Typography\nThe system employs a dual-font strategy to balance authority with accessibility.\n\n*   **Display & Headlines (Manrope):** Chosen for its geometric precision and modern character. It commands attention for page titles and large data points (e.g., `headline-lg` for dashboard summaries).\n*   **Body & Labels (Inter):** The workhorse of the system. Inter’s high x-height provides exceptional readability in high-density areas like appointment tables (`body-md`) and status tags (`label-md`).\n\n**Editorial Hierarchy:**\n- Use `display-sm` for hero metrics to establish confidence.\n- Use `label-sm` in `on-surface-variant` for metadata to ensure secondary information remains present but unobtrusive.\n\n---\n\n## 4. Elevation & Depth\nIn this system, depth is a function of light and layer, not just shadows.\n\n*   **Tonal Layering:** Always attempt to define depth via color first. A `surface-container-highest` card on a `surface-container` background provides all the hierarchy needed for a \"Modern SaaS\" aesthetic.\n*   **Ambient Shadows:** When elevation is required (e.g., a modal or an active card), use extra-diffused shadows.\n    *   *Specification:* `box-shadow: 0 12px 40px rgba(5, 52, 92, 0.06);` (Using a tinted `on-surface` color for the shadow prevents the \"dirty\" look of grey shadows).\n*   **The Ghost Border:** If a boundary is strictly required for accessibility (e.g., input fields), use `outline-variant` at 20% opacity. Never use 100% opaque borders.\n*   **Glassmorphism:** For floating navigation or top-bars, use `surface-container-lowest` at 70% opacity with a `blur(12px)` to allow the \"medical teals\" of the background to bleed through softly.\n\n---\n\n## 5. Components\n\n### Buttons\n- **Primary:** Filled with `primary`, text in `on-primary`. Use `xl` (0.75rem) roundedness for a soft, approachable feel.\n- **Secondary:** Use `secondary-container` with `on-secondary-container`. This provides a \"recessed\" look that doesn't compete with the primary action.\n\n### The Appointment Table (Critical Component)\n- **Forbid Dividers:** Do not use horizontal lines between rows. Use `2.5` (0.85rem) vertical padding and a very subtle hover state change to `surface-container-low` to define rows.\n- **Status Chips:** Use `secondary-container` for neutral states and `error-container` for cancellations. Keep labels in `label-md` uppercase to ensure they feel like \"stamps\" of authority.\n\n### Input Fields\n- Use `surface-container-lowest` for the field background.\n- Apply the \"Ghost Border\" (`outline-variant` at 20%) only on focus.\n- Use `spacing-3` (1rem) for internal padding to maintain the \"Healthcare Trust\" sense of space.\n\n### Additional: Metric Cards\n- Use `headline-sm` for the value and `label-md` for the trend.\n- Place a subtle gradient mesh in the background using `surface-tint` at 5% opacity to add visual \"soul.\"\n\n---\n\n## 6. Do's and Don'ts\n\n### Do\n*   **DO** use whitespace as a structural element. If a section feels crowded, increase the spacing from `spacing-4` to `spacing-6`.\n*   **DO** use `surface-container-highest` to highlight the current active selection in a list or navigation.\n*   **DO** ensure all status colors (teal, red, neutral) have sufficient contrast against their containers for accessibility.\n\n### Don't\n*   **DON'T** use black (#000000) for text. Always use `on-surface` (#05345c) to maintain the soft, sophisticated teal-neutral harmony.\n*   **DON'T** use \"Standard\" 4px radius. Follow the scale: use `xl` (0.75rem) for large cards and `full` for tags/chips to maintain a modern, friendly aesthetic.\n*   **DON'T** stack more than three levels of surface containers. Too many layers will break the \"Clean & Professional\" promise.",
+        "colorVariant": "TONAL_SPOT",
+        "overridePrimaryColor": "#0F766E",
+        "overrideNeutralColor": "#64748B",
+        "spacingScale": 3
+      },
+      "screenInstances": [
+        {
+          "id": "08cc2021d12e4de5bb268719b1d10a8a",
+          "sourceScreen": "projects/16152203455316141232/screens/08cc2021d12e4de5bb268719b1d10a8a",
+          "x": 869,
+          "y": -589,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "44d7687f-3543-4143-a137-92a2838c5203",
+          "sourceScreen": "projects/16152203455316141232/screens/13679521892251424711",
+          "x": 2348,
+          "y": -1400,
+          "width": 1280,
+          "height": 676,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "5530749f-6305-4462-a7d6-9ade279cb6c7",
+          "sourceScreen": "projects/16152203455316141232/screens/17588881219496639485",
+          "x": 869,
+          "y": -1400,
+          "width": 1139,
+          "height": 523,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "7e098eb9-b8ae-43bb-ba0f-6ce0171c1509",
+          "sourceScreen": "projects/16152203455316141232/screens/3987106612264065439",
+          "x": 3755,
+          "y": -1414,
+          "width": 1280,
+          "height": 676,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "assets-b49782ed9cb344c6b4d022bb51f58a6d-1774774370710",
+          "x": -329,
+          "y": 825,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/b49782ed9cb344c6b4d022bb51f58a6d",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "db6645c5bd40484597c2e42fc2e9f6ec",
+          "sourceScreen": "projects/16152203455316141232/screens/db6645c5bd40484597c2e42fc2e9f6ec",
+          "x": 3771,
+          "y": -596,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "fd061ac5cc204502bd943c53f52ecef0",
+          "sourceScreen": "projects/16152203455316141232/screens/fd061ac5cc204502bd943c53f52ecef0",
+          "x": 2348,
+          "y": -589,
+          "width": 1280,
+          "height": 1024
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/8923657499171839053",
+      "title": "Appointments Dashboard",
+      "visibility": "PRIVATE",
+      "createTime": "2026-03-29T07:14:17.662656Z",
+      "updateTime": "2026-03-29T08:51:32.240306Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/8923657499171839053/files/da009486c7154010aaa1a432314f0466",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhFLK0g5Bp_2I-pHJ5dI9flVB8xCc7keWYVKpBufvBi0q9SetRjPNJ5Zmq8hzs1Txq9c9iik6q0G2lGGRpco7IzY-qOtnb3DruM3j4zmp4HS4Y2gLxyJkGcd7y5yz8_tI4TIdDBWTaAXJuv73QSfGOfshR0sVQCXzRwgPQAMtsP4uBSAbrhdubSXjYHcyc7dhC1j01cl3COJ3KQlcJllX4p2nSDjs0PfKanUKn-Yuhxnr1WKd4hBDbhN30"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "MANROPE",
+        "roundness": "ROUND_FOUR",
+        "customColor": "#008B8B",
+        "headlineFont": "MANROPE",
+        "bodyFont": "INTER",
+        "labelFont": "INTER",
+        "namedColors": {
+          "background": "#f7f9fb",
+          "error": "#a83836",
+          "error_container": "#fa746f",
+          "error_dim": "#67040d",
+          "inverse_on_surface": "#9a9d9f",
+          "inverse_primary": "#91feef",
+          "inverse_surface": "#0b0f10",
+          "on_background": "#2c3437",
+          "on_error": "#fff7f6",
+          "on_error_container": "#6e0a12",
+          "on_primary": "#e2fff9",
+          "on_primary_container": "#005c54",
+          "on_primary_fixed": "#004841",
+          "on_primary_fixed_variant": "#00675e",
+          "on_secondary": "#f7f9ff",
+          "on_secondary_container": "#435368",
+          "on_secondary_fixed": "#314055",
+          "on_secondary_fixed_variant": "#4d5d73",
+          "on_surface": "#2c3437",
+          "on_surface_variant": "#596064",
+          "on_tertiary": "#f4f9ff",
+          "on_tertiary_container": "#255169",
+          "on_tertiary_fixed": "#0c3e55",
+          "on_tertiary_fixed_variant": "#305b73",
+          "outline": "#747c80",
+          "outline_variant": "#acb3b7",
+          "primary": "#006b62",
+          "primary_container": "#89f5e7",
+          "primary_dim": "#005e56",
+          "primary_fixed": "#89f5e7",
+          "primary_fixed_dim": "#7ae7d8",
+          "secondary": "#506076",
+          "secondary_container": "#d3e4fe",
+          "secondary_dim": "#44546a",
+          "secondary_fixed": "#d3e4fe",
+          "secondary_fixed_dim": "#c5d6f0",
+          "surface": "#f7f9fb",
+          "surface_bright": "#f7f9fb",
+          "surface_container": "#eaeff2",
+          "surface_container_high": "#e3e9ed",
+          "surface_container_highest": "#dce4e8",
+          "surface_container_low": "#f0f4f7",
+          "surface_container_lowest": "#ffffff",
+          "surface_dim": "#d4dbdf",
+          "surface_tint": "#006b62",
+          "surface_variant": "#dce4e8",
+          "tertiary": "#3a647d",
+          "tertiary_container": "#b5e0fd",
+          "tertiary_dim": "#2d5870",
+          "tertiary_fixed": "#b5e0fd",
+          "tertiary_fixed_dim": "#a7d2ee"
+        },
+        "designMd": "# Design System Strategy: Clinical Editorial\n\n## 1. Overview & Creative North Star\n\n### The Creative North Star: \"The Clinical Curator\"\nThis design system moves away from the sterile, rigid grids typical of medical software and toward an editorial experience that feels both authoritative and serene. We are not building a database; we are building a high-end management environment. \n\nThe system utilizes **Soft Minimalism** to reduce cognitive load for healthcare professionals. By prioritizing intentional asymmetry—such as offset headers and breathing room that exceeds standard \"safe zones\"—we create a layout that feels bespoke. Elements should feel like they are floating on a cohesive canvas rather than being locked into boxes. The goal is a \"Premium Trust\" aesthetic: the precision of a laboratory mixed with the comfort of a high-end wellness retreat.\n\n---\n\n## 2. Colors\n\nThe palette is anchored in deep, professional teals (`primary`) and expansive, airy neutrals (`surface`). \n\n### The \"No-Line\" Rule\nTo achieve a high-end feel, **do not use 1px solid borders to define sections.** Borders create visual noise and make an interface feel \"boxy.\" Instead, define boundaries through tonal shifts. For example, a dashboard sidebar should use `surface-container-low` against a main content area of `surface`. \n\n### Surface Hierarchy & Nesting\nTreat the UI as a series of layered materials.\n*   **Base Layer:** `surface` (#f7f9fb)\n*   **Sectional Layer:** `surface-container-low` (#f0f4f7)\n*   **Active Elements/Cards:** `surface-container-lowest` (#ffffff)\nBy nesting a `surface-container-lowest` card inside a `surface-container-low` section, you create a natural lift that signals priority without a single line of CSS border.\n\n### The \"Glass & Gradient\" Rule\nFor floating elements like modals or navigation overlays, use **Glassmorphism**. Apply a semi-transparent `surface` color with a `backdrop-blur`. \n*   **Signature Textures:** For primary CTAs or high-level metric cards, apply a subtle linear gradient from `primary` (#006b62) to `primary-dim` (#005e56). This adds a \"soul\" to the UI that flat colors cannot replicate, suggesting depth and premium quality.\n\n---\n\n## 3. Typography\n\nThe typography strategy uses a dual-font approach to balance personality with extreme utility.\n\n*   **Display & Headlines (Manrope):** We use Manrope for all headers (`display-lg` down to `headline-sm`). Its geometric yet friendly curves provide a modern, \"tech-forward\" clinical feel. Use `on-surface` (#2c3437) for these to maintain authority.\n*   **Title & Body (Inter):** For data-heavy areas, Inter provides world-class legibility. Use `title-md` for patient names and `body-md` for secondary details.\n*   **Hierarchy as Identity:** Create contrast by pairing a large `headline-md` title with a significantly smaller, all-caps `label-md` in `on-surface-variant` for metadata. This \"Editorial\" contrast makes the information feel curated.\n\n---\n\n## 4. Elevation & Depth\n\n### The Layering Principle\nDepth is achieved through the **Tonal Stack**. \n1.  **Background:** `background` (#f7f9fb)\n2.  **Parent Container:** `surface-container` (#eaeff2)\n3.  **Child Component:** `surface-container-lowest` (#ffffff)\n\n### Ambient Shadows\nShadows must be \"breathable.\" For floating cards, use a multi-layered shadow with a large blur (20px–40px) at a very low opacity (4%–8%). The shadow color should not be black; use a tinted version of `on-secondary-container` (#435368) to make the shadow feel like a natural part of the teal-tinted environment.\n\n### The \"Ghost Border\" Fallback\nIf contrast is required for accessibility in input fields or specific data boundaries, use a **Ghost Border**. This is the `outline-variant` (#acb3b7) at **15% opacity**. It provides a hint of structure without interrupting the fluid layout.\n\n---\n\n## 5. Components\n\n### Buttons\n*   **Primary:** Solid `primary` background with `on-primary` text. Use `xl` (0.75rem) roundedness for a modern, approachable feel.\n*   **Secondary:** `secondary-container` background with `on-secondary-container` text. No border.\n*   **Tertiary:** No background; use `primary` text. Use for low-emphasis actions like \"Cancel.\"\n\n### Input Fields\n*   **Styling:** Use `surface-container-lowest` for the field background. \n*   **Focus State:** Instead of a heavy border, use a 2px outer glow of `primary` at 20% opacity.\n*   **Labels:** Use `label-md` in `on-surface-variant` positioned strictly above the field, never inside.\n\n### Cards & Lists\n*   **No Dividers:** Prohibit the use of horizontal rules (`<hr>`) in lists. \n*   **Separation:** Use vertical white space (Spacing `4` or `1.4rem`) or subtle background alternating between `surface` and `surface-container-low`.\n*   **Appointments List:** As seen in clinical contexts, use `surface-container-lowest` for the entire list container, with individual rows separated by whitespace and a `sm` (0.125rem) rounded hover state.\n\n### Clinic-Specific Components\n*   **Status Badges:** Use `error_container` for cancelled appointments and a custom teal variant using `primary_container` for \"Confirmed.\" Keep these small and pill-shaped (`full` roundedness).\n*   **Patient Avatars:** Use a \"Soft Circle\" (Roundedness `xl`) rather than a perfect circle to maintain the editorial look.\n\n---\n\n## 6. Do's and Don'ts\n\n### Do:\n*   **Do** use the Spacing Scale religiously. Consistent gaps (e.g., `8` or 2.75rem between major sections) are what make a layout feel \"High-End.\"\n*   **Do** use `on-surface-variant` for help text to create a clear visual hierarchy against primary data.\n*   **Do** allow elements to \"bleed\" or overlap slightly in hero areas to break the \"boxed-in\" dashboard feel.\n\n### Don't:\n*   **Don't** use 100% black text. Always use `on-surface` (#2c3437) to keep the aesthetic soft and sophisticated.\n*   **Don't** use \"Default\" shadows. If you can clearly see where a shadow ends, it is too heavy.\n*   **Don't** cram information. If a page feels full, increase the page height and add more whitespace. In medical software, \"Spacious\" equals \"Calm.\"",
+        "colorVariant": "TONAL_SPOT",
+        "overridePrimaryColor": "#0D9488",
+        "overrideSecondaryColor": "#64748B",
+        "overrideNeutralColor": "#F8FAFC",
+        "spacingScale": 3
+      },
+      "screenInstances": [
+        {
+          "id": "2e0b94e3-82c0-4539-95eb-27f5cdb999a1",
+          "sourceScreen": "projects/8923657499171839053/screens/6081873769679052627",
+          "y": 2102,
+          "width": 1146,
+          "height": 399,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "521aa6ff-e666-4fb2-aaf8-2c1a24b388fe",
+          "sourceScreen": "projects/8923657499171839053/screens/10019200791397008297",
+          "x": 1113,
+          "y": 1447,
+          "width": 1146,
+          "height": 399,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "840a5fb172ac40e98759d8e152bb67f4",
+          "sourceScreen": "projects/8923657499171839053/screens/840a5fb172ac40e98759d8e152bb67f4",
+          "x": 2876,
+          "y": -406,
+          "width": 1280,
+          "height": 1435
+        },
+        {
+          "id": "assets-bdb023d60d8c4fa1a30ed693d03e4f0d-1774768483115",
+          "x": 64,
+          "y": 779,
+          "width": 960,
+          "height": 540,
+          "sourceAsset": "assets/bdb023d60d8c4fa1a30ed693d03e4f0d",
+          "type": "DESIGN_SYSTEM_INSTANCE"
+        },
+        {
+          "id": "b8249b29ac53478d98f839678498b5c1",
+          "sourceScreen": "projects/8923657499171839053/screens/b8249b29ac53478d98f839678498b5c1",
+          "x": 5894,
+          "y": -360,
+          "width": 1280,
+          "height": 1637
+        },
+        {
+          "id": "c9a2980c-0b96-40ab-b9da-791a03d5da3f",
+          "sourceScreen": "projects/8923657499171839053/screens/8466301290082696988",
+          "width": 1139,
+          "height": 523,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "d0366b99879240c896365f7dbbdc4cb1",
+          "sourceScreen": "projects/8923657499171839053/screens/d0366b99879240c896365f7dbbdc4cb1",
+          "x": 1429,
+          "y": -406,
+          "width": 1280,
+          "height": 1217
+        },
+        {
+          "id": "d6803951778741f5a61a9880160cb314",
+          "sourceScreen": "projects/8923657499171839053/screens/d6803951778741f5a61a9880160cb314",
+          "x": 1203,
+          "y": 2084,
+          "width": 1280,
+          "height": 1137
+        },
+        {
+          "id": "e17a4316295d42ba806b1f03b9e9f324",
+          "sourceScreen": "projects/8923657499171839053/screens/e17a4316295d42ba806b1f03b9e9f324",
+          "x": 4373,
+          "y": -360,
+          "width": 1280,
+          "height": 1024
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/2575261936885103023",
+      "title": "Modern Clinic CRM Dashboard",
+      "visibility": "PRIVATE",
+      "createTime": "2026-03-28T05:50:00.459031Z",
+      "updateTime": "2026-03-28T06:04:19.812361Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/2575261936885103023/files/b03a5ab035d443d5976d4061a0cd707b",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uir7185Whd28iHIAmjeCJcBkcldvMT9AC5fOK4gt637Nn4E0YFYDu9sEhJDBocPoc0ILM-HcQvb68MkdbrpcEQHsPMPFbEp3JWecMdjmrkzK6EftRoAAjXwPdJFphVYT2kSWSGUXpvZfokRh8kbf_eWBcHdcmH1mXK8GA8iHnh2cLEm-9crowvtzIzF6ZPzYDUB8B0ZEohUkSQeWbO6O57scfeRl6rE7Ue8Ccrafx3dapENPNWVui71DuY"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#137fec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "08f7e7e9acae4e29a94fbb405cb56255",
+          "sourceScreen": "projects/2575261936885103023/screens/08f7e7e9acae4e29a94fbb405cb56255",
+          "x": 4270,
+          "y": -269,
+          "width": 1376,
+          "height": 768
+        },
+        {
+          "id": "1e73bfeeb960434bb45aa018694554f1",
+          "sourceScreen": "projects/2575261936885103023/screens/1e73bfeeb960434bb45aa018694554f1",
+          "x": 4130,
+          "y": 701,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "1f46cbbb26f84d3ca1dafd72505684da",
+          "sourceScreen": "projects/2575261936885103023/screens/1f46cbbb26f84d3ca1dafd72505684da",
+          "x": 6988,
+          "y": 829,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        },
+        {
+          "id": "247db39d8c8f42a0866d794215247912",
+          "sourceScreen": "projects/2575261936885103023/screens/247db39d8c8f42a0866d794215247912",
+          "y": 1988,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "2511ba38a6be4aec9c8c5488a01a1d57",
+          "sourceScreen": "projects/2575261936885103023/screens/2511ba38a6be4aec9c8c5488a01a1d57",
+          "x": 6958,
+          "y": -269,
+          "width": 1376,
+          "height": 768
+        },
+        {
+          "id": "35172101a54e416b8b383bd63919428a",
+          "sourceScreen": "projects/2575261936885103023/screens/35172101a54e416b8b383bd63919428a",
+          "x": 1441,
+          "y": 708,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "569fc65f60694fe8b8129f614bac4fb7",
+          "sourceScreen": "projects/2575261936885103023/screens/569fc65f60694fe8b8129f614bac4fb7",
+          "x": 2850,
+          "y": 666,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "6328cc2927764943a839541dea5901d2",
+          "sourceScreen": "projects/2575261936885103023/screens/6328cc2927764943a839541dea5901d2",
+          "x": 8302,
+          "y": -269,
+          "width": 1376,
+          "height": 768
+        },
+        {
+          "id": "93eaf48139bd42469e138b3db520bc59",
+          "sourceScreen": "projects/2575261936885103023/screens/93eaf48139bd42469e138b3db520bc59",
+          "x": 1486,
+          "y": -269,
+          "width": 1376,
+          "height": 768
+        },
+        {
+          "id": "aa7ad20fc5b844ceaa21166eeece465a",
+          "sourceScreen": "projects/2575261936885103023/screens/aa7ad20fc5b844ceaa21166eeece465a",
+          "x": -85,
+          "y": 690,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "aa9fe585825644ceb4ad3878c1543fa6",
+          "sourceScreen": "projects/2575261936885103023/screens/aa9fe585825644ceb4ad3878c1543fa6",
+          "x": 9987,
+          "y": -269,
+          "width": 1376,
+          "height": 768
+        },
+        {
+          "id": "c4b68fff-db72-4341-901c-35c05d2d054f",
+          "sourceScreen": "projects/2575261936885103023/screens/17751729063817466556",
+          "x": 144,
+          "y": -269,
+          "width": 1280,
+          "height": 733,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "cbc290b995e54e7a839153cd4f1974b9",
+          "sourceScreen": "projects/2575261936885103023/screens/cbc290b995e54e7a839153cd4f1974b9",
+          "x": 2926,
+          "y": -269,
+          "width": 1408,
+          "height": 768
+        },
+        {
+          "id": "e99c1a495db64ad1a411e3dca4d95a86",
+          "sourceScreen": "projects/2575261936885103023/screens/e99c1a495db64ad1a411e3dca4d95a86",
+          "x": 5614,
+          "y": -269,
+          "width": 1376,
+          "height": 768
+        },
+        {
+          "id": "f28a3b441eaf4b3ba7d6cd36c4e3b8c7",
+          "sourceScreen": "projects/2575261936885103023/screens/f28a3b441eaf4b3ba7d6cd36c4e3b8c7",
+          "x": 10990,
+          "y": -269,
+          "width": 1376,
+          "height": 768,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/3504628984385162250",
+      "title": "New Project",
+      "visibility": "PRIVATE",
+      "createTime": "2026-03-28T05:48:58.696040Z",
+      "updateTime": "2026-03-28T05:49:42.715208Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "origin": "STITCH",
+      "designTheme": {},
+      "screenInstances": [
+        {
+          "id": "160089a2-76d1-414f-9cdf-aef6c50c2c3d",
+          "sourceScreen": "projects/3504628984385162250/screens/8786728574022257136",
+          "width": 1280,
+          "height": 733,
+          "type": "SCREEN_INSTANCE"
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/1420546678120689217",
+      "title": "Generated Screen",
+      "visibility": "PRIVATE",
+      "createTime": "2026-03-12T04:47:08.751051Z",
+      "updateTime": "2026-03-12T04:53:33.541632Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/1420546678120689217/files/4174f6e06c6f4333a58ed20a4ddcbfd2",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ui0CZhaVYrUUE5JsuEsD_p-f__rAVZ7DRnA0r7Vv-fvduaorVVIl8Tzvu6uWd6x4dcgW6VdTAxdNJIV9VdV_773wRysVslkm0mBGPGRwwcWTwgWzaq857-4ZSqX-VnqZgc2mbqNjyBfdQBo1Z6hWVN0jIMzxFCx10AL04yOKjXQcSWsHg1ToHKnXRidiCOLU9vK8yzMdT3c8bAyl5HnKvEOhvr-JfNopFRZWX99VWnAe1jIK4k1PmnhR3I"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {},
+      "screenInstances": [
+        {
+          "id": "90f2bdda-2b5d-428e-8199-4c2fc4e46258",
+          "sourceScreen": "projects/1420546678120689217/screens/3109876485445448938",
+          "width": 338,
+          "height": 425
+        },
+        {
+          "id": "af84d11184d347c786a2b61b3de8112e",
+          "sourceScreen": "projects/1420546678120689217/screens/af84d11184d347c786a2b61b3de8112e",
+          "x": 402,
+          "width": 390,
+          "height": 884
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/6595734361121022195",
+      "title": "Strategy Studio Redesign V1",
+      "visibility": "PRIVATE",
+      "createTime": "2026-03-10T11:26:43.308557Z",
+      "updateTime": "2026-03-10T11:41:33.922780Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/6595734361121022195/files/a27e72fdb75e4f5d9e761fccbc93e60b",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhOM_ku1lrxdQ1iqUuxaqhsvTc5ZREJCTjTpwBSPhIMpeiT3EG1q0rgCh_y_2g1vJLXNvwICDC3DZ8QNNfW81xqNHa8KuLbfRyk65dTo6rg1ZsJoKlJTFR7DdpMYvsn6JIAmhRphn6YUK4WI8cfT5GPC122l5ov6lq01LvteSOPqABa4IFBoASSWWrkuTUpLQYtaeX-ualcgJWmoLC67fGwSvwHA0xSCvfnjcQYSm60HOauxk2xEzktarM"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#137fec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "0376123613084759851ccfa3db71ad5c",
+          "sourceScreen": "projects/6595734361121022195/screens/0376123613084759851ccfa3db71ad5c",
+          "x": 2328,
+          "width": 688,
+          "height": 384,
+          "hidden": true
+        },
+        {
+          "id": "069c438f49574ebd939f0b760da60204",
+          "sourceScreen": "projects/6595734361121022195/screens/069c438f49574ebd939f0b760da60204",
+          "x": 4618,
+          "y": 224,
+          "width": 688,
+          "height": 384
+        },
+        {
+          "id": "1142ab44b92148419ceea814d92fa312",
+          "sourceScreen": "projects/6595734361121022195/screens/1142ab44b92148419ceea814d92fa312",
+          "x": 6714,
+          "y": 224,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "213a54c8c517405b88f3a65e7eb288e0",
+          "sourceScreen": "projects/6595734361121022195/screens/213a54c8c517405b88f3a65e7eb288e0",
+          "x": 5366,
+          "y": 79,
+          "width": 1280,
+          "height": 1098,
+          "hidden": true
+        },
+        {
+          "id": "278598dadee8426995345316744dde79",
+          "sourceScreen": "projects/6595734361121022195/screens/278598dadee8426995345316744dde79",
+          "x": 13672,
+          "width": 688,
+          "height": 384,
+          "hidden": true
+        },
+        {
+          "id": "38275c80-c864-4493-9ade-063106630761",
+          "sourceScreen": "projects/6595734361121022195/screens/16696925395168004221",
+          "width": 1512,
+          "height": 1129,
+          "hidden": true,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "859515b1302e4ecbbc3fdbc4066333a1",
+          "sourceScreen": "projects/6595734361121022195/screens/859515b1302e4ecbbc3fdbc4066333a1",
+          "x": 11736,
+          "width": 688,
+          "height": 384,
+          "hidden": true
+        },
+        {
+          "id": "8dcc8d8589094fbcb03be9b3986122e2",
+          "sourceScreen": "projects/6595734361121022195/screens/8dcc8d8589094fbcb03be9b3986122e2",
+          "x": 1576,
+          "width": 688,
+          "height": 384,
+          "hidden": true
+        },
+        {
+          "id": "b300ca91c7034bbbaf807b728cfd900b",
+          "sourceScreen": "projects/6595734361121022195/screens/b300ca91c7034bbbaf807b728cfd900b",
+          "x": 3672,
+          "width": 688,
+          "height": 384,
+          "hidden": true
+        },
+        {
+          "id": "d79c93c5a1b94325907ee96049f77432",
+          "sourceScreen": "projects/6595734361121022195/screens/d79c93c5a1b94325907ee96049f77432",
+          "x": 5370,
+          "y": 224,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "f94f60145e4e4ae5993020f3f12a4b60",
+          "sourceScreen": "projects/6595734361121022195/screens/f94f60145e4e4ae5993020f3f12a4b60",
+          "x": 10392,
+          "width": 688,
+          "height": 384,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/667274906881972656",
+      "title": "Strategy Studio Dark Mode Variant",
+      "visibility": "PRIVATE",
+      "createTime": "2026-03-10T11:25:51.656834Z",
+      "updateTime": "2026-03-10T11:26:37.553697Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/667274906881972656/files/cc2072a02bab45a1911229583073c70e",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiiVNMtZdcITWJasm5wM1qXfCadveyEDgO92MOHI7PaB99t55F9xCNT4wR4wnIAmgShTkdvqxeSR_VdlE1ZeCCyjScBVFaXTQAKEdJlAKKNyqYwH05gsY9Ea1Dfa9b35juAB6UCdB0-qNpzK11_fxwwfYyr2yxTZStQIhwrNq5DILbOxJAZbG6Li-FHnaATuLxy5QyQ4PXH2r-aRNb6Gbi_LTINdVeIlYlWaJolvCXEVaQMqSrloC8V"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#137fec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "04064036-05b8-412c-869a-d9d25f3dd299",
+          "sourceScreen": "projects/667274906881972656/screens/13583843946746434633",
+          "width": 1512,
+          "height": 1129,
+          "type": "SCREEN_INSTANCE"
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/9801635509568493730",
+      "title": "Algo Trading Setup Redesign V1",
+      "visibility": "PRIVATE",
+      "createTime": "2026-03-10T10:43:17.552334Z",
+      "updateTime": "2026-03-10T10:51:26.919644Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/9801635509568493730/files/f72d69a2f95c4b2b8bd500d344b57431",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugri0r6-e-ERG2dtzOhbhV84081z7q80_d5p7QKMuokfDtg5rzb8HR4Mtbj7ctFf_J5kt-LOlnJ3CvpZq8_xVVxDIdPAXBiHIFGnzysS9r_-3pBHnKr4hALbfaFd5xoEaarjQQ_1wbU7mIxyOBe5rR73k26q5H9fDcSh2Zqlngw5EGlCUY441lzhsGRwNpTbtt4ozMcoO3pUKLzYYILgpFXRMi9MAV4sE10VdWcaraqciFKrCrcRH6akg"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#137fec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "07256481898340cda0ea5645bbc0cbd4",
+          "sourceScreen": "projects/9801635509568493730/screens/07256481898340cda0ea5645bbc0cbd4",
+          "x": 24,
+          "y": -18,
+          "width": 688,
+          "height": 384
+        },
+        {
+          "id": "09044e895aa349dc91a720fe9dc34ab9",
+          "sourceScreen": "projects/9801635509568493730/screens/09044e895aa349dc91a720fe9dc34ab9",
+          "x": -727,
+          "y": -18,
+          "width": 688,
+          "height": 384
+        },
+        {
+          "id": "382593b18eaa43499f4b191ef3d97fe5",
+          "sourceScreen": "projects/9801635509568493730/screens/382593b18eaa43499f4b191ef3d97fe5",
+          "x": 1026,
+          "y": 655,
+          "width": 688,
+          "height": 384
+        },
+        {
+          "id": "46e40fe652a34cffb72a8821565d53eb",
+          "sourceScreen": "projects/9801635509568493730/screens/46e40fe652a34cffb72a8821565d53eb",
+          "x": 1344,
+          "y": 1395,
+          "width": 688,
+          "height": 384
+        },
+        {
+          "id": "78ae9fd02916414b90ce97a6260e998a",
+          "sourceScreen": "projects/9801635509568493730/screens/78ae9fd02916414b90ce97a6260e998a",
+          "x": 2888,
+          "y": 7,
+          "width": 704,
+          "height": 384
+        },
+        {
+          "id": "89a2aef830f94971ac7f55dc33332f56",
+          "sourceScreen": "projects/9801635509568493730/screens/89a2aef830f94971ac7f55dc33332f56",
+          "x": 2370,
+          "y": 655,
+          "width": 688,
+          "height": 384
+        },
+        {
+          "id": "9836c2d7ce2342fa95e367bc553721c8",
+          "sourceScreen": "projects/9801635509568493730/screens/9836c2d7ce2342fa95e367bc553721c8",
+          "x": 1511,
+          "y": -18,
+          "width": 688,
+          "height": 384
+        },
+        {
+          "id": "ad0a89b84dac4e5e81cfb36b1f8c2d98",
+          "sourceScreen": "projects/9801635509568493730/screens/ad0a89b84dac4e5e81cfb36b1f8c2d98",
+          "x": 4124,
+          "y": 15,
+          "width": 704,
+          "height": 384
+        },
+        {
+          "id": "b6d4bfee-fee3-41fa-a89e-2e5a534514e3",
+          "sourceScreen": "projects/9801635509568493730/screens/5440864462716690567",
+          "y": 655,
+          "width": 962,
+          "height": 484,
+          "type": "SCREEN_INSTANCE"
+        },
+        {
+          "id": "d3a510bf114143c9b3ec8ddf562fddb3",
+          "sourceScreen": "projects/9801635509568493730/screens/d3a510bf114143c9b3ec8ddf562fddb3",
+          "y": 1395,
+          "width": 688,
+          "height": 384
+        },
+        {
+          "id": "da7d6c3d662f4484868f5e8c9cf66bfa",
+          "sourceScreen": "projects/9801635509568493730/screens/da7d6c3d662f4484868f5e8c9cf66bfa",
+          "x": 2108,
+          "width": 688,
+          "height": 384
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/14478515506245461631",
+      "title": "Now Playing Dark Mode",
+      "visibility": "PRIVATE",
+      "createTime": "2026-02-23T23:11:30.485021Z",
+      "updateTime": "2026-02-23T23:13:37.461683Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/14478515506245461631/files/a0236ee58acf485b8e261b301860fcd6",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ui15ZxY0nM4QVjEtL_AZ8OOsaKZKC3_yTg91ayvvuDyLOZE3JSt7d-EskfcMyxBekjziYADv4SkTDuuMp3iksM1DI9T4DZyRyL0U-Uxg5CCETtl5GnKQKMAbgqWG1rFcFoQPSEeBD22ldeL0y4lqD-cGAxdD2CHah22q0t4UVcBQehCnpGrPQWiW9Iam1g2HLy7rZ2hqQYOa_r0SCHfbG7PlGYpliUolkzjiz_gBRF5n0j42aLYldEW5_o6"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_TWELVE",
+        "customColor": "#ec1337",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "71fc17498ff14e8aab243f953b7303a7",
+          "sourceScreen": "projects/14478515506245461631/screens/71fc17498ff14e8aab243f953b7303a7",
+          "width": 390,
+          "height": 884
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/583640182399924025",
+      "title": "Now Playing Full Screen",
+      "visibility": "PRIVATE",
+      "createTime": "2026-02-23T23:01:38.714725Z",
+      "updateTime": "2026-02-23T23:07:36.591605Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/583640182399924025/files/2059332471154373aeb55aaac83c778a",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uj_bVsRV_a9B60q_5jJ5y7Lz2sUUPbQuBec9mSXINGVM6l0PTBkEPvBbW47UzCWuXOqXv9ox3sP7apqGpXZ7ZArWbs_86EbTE5U9qI0fg5SBOArbFBj1KgvhK-FonJC2JBfXV_KkiIiUXvaNXAzvPw3oglE_WTNctdgpZiZoLj9cKGNkHh46fvX3-8cHMnHx9rJq3GwP8_3BdW8V4bsbc0-RO-VJ2I-qbUw743FG8kq2f5TSVTVQI_w7w"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "SPLINE_SANS",
+        "roundness": "ROUND_FULL",
+        "customColor": "#1db954",
+        "saturation": 2
+      },
+      "screenInstances": [
+        {
+          "id": "736913702dde49d5ac6b9501ffc285a1",
+          "sourceScreen": "projects/583640182399924025/screens/736913702dde49d5ac6b9501ffc285a1",
+          "y": 256,
+          "width": 390,
+          "height": 989,
+          "hidden": true
+        },
+        {
+          "id": "90333eefc5b649a3bfde7a894d38416a",
+          "sourceScreen": "projects/583640182399924025/screens/90333eefc5b649a3bfde7a894d38416a",
+          "x": 454,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "c92fa96519b5412cacf4d0199b081617",
+          "sourceScreen": "projects/583640182399924025/screens/c92fa96519b5412cacf4d0199b081617",
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "d0aecf9cade146979d583d1d5b3372c9",
+          "sourceScreen": "projects/583640182399924025/screens/d0aecf9cade146979d583d1d5b3372c9",
+          "x": 946,
+          "y": 87,
+          "width": 390,
+          "height": 1000,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/2391921347925928087",
+      "visibility": "PRIVATE",
+      "createTime": "2026-02-23T22:59:02.285854Z",
+      "updateTime": "2026-02-23T22:59:04.059182Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "origin": "STITCH",
+      "designTheme": {},
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/919399505825849642",
+      "title": "Evidence Board (Receipts)",
+      "visibility": "PRIVATE",
+      "createTime": "2026-01-21T14:12:54.550597Z",
+      "updateTime": "2026-01-21T14:14:36.174133Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/919399505825849642/files/1a7416b7d3534646b4440dfc9fa53cd5",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujh_hN0myth_9j84DuaksylMN8pibN5t9t136jcqva4LIqFEPqNfcxR6SkLytFJdXMwjmnAn2vZcRIC3AOcC5HsMFXPX4YbrwAIf3XbXdra476YkPPm53OIHvcWdwRR_Lu-jf4TXlDqrN3tnb7cLCdY7IDax4TLAt4-JQQmRPPlkL07SInrHKSpyQ2jF6eMci_SyW2wvINX0e9qDYYfNiZ_PQP-6sawCgmqZioXJILt__Ek6gB60SwUsA"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#197fe6",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "044849f20d32421fbf86bef7f0150e40",
+          "sourceScreen": "projects/919399505825849642/screens/044849f20d32421fbf86bef7f0150e40",
+          "x": 2688,
+          "width": 1280,
+          "height": 1274
+        },
+        {
+          "id": "2baa9c546a604abe8515f43bec6a99e6",
+          "sourceScreen": "projects/919399505825849642/screens/2baa9c546a604abe8515f43bec6a99e6",
+          "x": 1344,
+          "width": 1280,
+          "height": 1220
+        },
+        {
+          "id": "d2267c5dfbf9440a8a6b7bd8b2eb1798",
+          "sourceScreen": "projects/919399505825849642/screens/d2267c5dfbf9440a8a6b7bd8b2eb1798",
+          "x": 4032,
+          "width": 1280,
+          "height": 1677
+        },
+        {
+          "id": "d26f0205f4f34527af5c5f26b842e106",
+          "sourceScreen": "projects/919399505825849642/screens/d26f0205f4f34527af5c5f26b842e106",
+          "width": 1280,
+          "height": 1608
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/14674518930338707611",
+      "title": "workSmartOS Desktop Dashboard",
+      "visibility": "PRIVATE",
+      "createTime": "2026-01-21T13:46:40.757584Z",
+      "updateTime": "2026-01-21T14:10:46.437681Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/14674518930338707611/files/377dd847b357418282a201a94c8f5363",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ug564UY2ogZ-CWybzJTkJkEyKjabDkw7Lnn2MmPGbMkeEduOmS9EtgaGo6QX_9sUBhgT_0e9JvhsL2W5wtYyjhu7lTXIyNxcI2x-gzPezIwxgwE6XbyoZS8Fzi9H4E5CLTaMYbDS2w5ZjX6-N1e8p5kT3Jd4pC7Yz2GUxlu4K2Z1Q3BHPvJeCtq78H8jcj3WdW5QF_LMDKM0kArtqGxnmvDrNDIOw0XaWMEtyRUfYY27KC44ZGIx2kcjjCH"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#137fec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "1d08c07ce15e46c1b56c1404d33268b9",
+          "sourceScreen": "projects/14674518930338707611/screens/1d08c07ce15e46c1b56c1404d33268b9",
+          "x": 5114,
+          "y": 4740
+        },
+        {
+          "id": "433053549d13480681ba3be4fc1149a6",
+          "sourceScreen": "projects/14674518930338707611/screens/433053549d13480681ba3be4fc1149a6",
+          "x": 4465,
+          "y": 2960,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "6a4d70854df34629a2a72e99cd790174",
+          "sourceScreen": "projects/14674518930338707611/screens/6a4d70854df34629a2a72e99cd790174",
+          "y": 2967,
+          "width": 1280,
+          "height": 1163
+        },
+        {
+          "id": "7343d72401c8434e97386c03ed8efaa2",
+          "sourceScreen": "projects/14674518930338707611/screens/7343d72401c8434e97386c03ed8efaa2",
+          "x": 1461,
+          "y": 1337,
+          "width": 1280,
+          "height": 1195
+        },
+        {
+          "id": "88c63e8477854bd28d308096b7af539f",
+          "sourceScreen": "projects/14674518930338707611/screens/88c63e8477854bd28d308096b7af539f",
+          "x": 1344,
+          "width": 1280,
+          "height": 1088
+        },
+        {
+          "id": "8983c2e4a24b4893aadafb23283e0ee8",
+          "sourceScreen": "projects/14674518930338707611/screens/8983c2e4a24b4893aadafb23283e0ee8",
+          "x": 1741,
+          "y": 4748,
+          "width": 1280,
+          "height": 1031
+        },
+        {
+          "id": "8a93d938f97849d5adc10c6a46aedf91",
+          "sourceScreen": "projects/14674518930338707611/screens/8a93d938f97849d5adc10c6a46aedf91",
+          "y": 1344,
+          "width": 1280,
+          "height": 1367
+        },
+        {
+          "id": "963028139aae4d0fbd3a37b4ddcdcead",
+          "sourceScreen": "projects/14674518930338707611/screens/963028139aae4d0fbd3a37b4ddcdcead",
+          "x": 1573,
+          "y": 2967,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "a29c2fb877e44a8b9b6dec2a6aa20f4f",
+          "sourceScreen": "projects/14674518930338707611/screens/a29c2fb877e44a8b9b6dec2a6aa20f4f",
+          "x": 3282,
+          "y": 4748,
+          "width": 1280,
+          "height": 1025
+        },
+        {
+          "id": "a59b6d18914946d1a14a75526fcfbb2a",
+          "sourceScreen": "projects/14674518930338707611/screens/a59b6d18914946d1a14a75526fcfbb2a",
+          "y": 4740,
+          "width": 1280,
+          "height": 1175
+        },
+        {
+          "id": "b6ad73a29e9949e980d2590d081a4317",
+          "sourceScreen": "projects/14674518930338707611/screens/b6ad73a29e9949e980d2590d081a4317",
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "d0780c6904c14db7a94bb21822599cd2",
+          "sourceScreen": "projects/14674518930338707611/screens/d0780c6904c14db7a94bb21822599cd2",
+          "x": 3007,
+          "y": 2960,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "f4f5185582d1469a80d14871c96e4988",
+          "sourceScreen": "projects/14674518930338707611/screens/f4f5185582d1469a80d14871c96e4988",
+          "y": 6171,
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "id": "feac2574bde6489fb5494c7284906497",
+          "sourceScreen": "projects/14674518930338707611/screens/feac2574bde6489fb5494c7284906497",
+          "x": 5956,
+          "y": 2960,
+          "width": 1280,
+          "height": 1524
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/11910691816292446637",
+      "title": "Project Portfolio Dashboard",
+      "visibility": "PRIVATE",
+      "createTime": "2026-01-21T13:29:26.468931Z",
+      "updateTime": "2026-01-21T13:33:22.948504Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/11910691816292446637/files/fefddd85a9fe4d32b17eb914aa75d59c",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujlvY4JYlzHw79KTbheAhWVluuiSlwFwIpvNDLpu66CcDqlwcc5JI-uYxi5Ep9X3nYmmairMZCaxKiA8ubxQrZpHUN0HR_lL_dsBLlqNWsmc4gE20uL45T0LMXkErl1Ry0uDagU1mPKv7pwDkmbAcs6alME7NbCPlogYrT_Pwzpx2SouPe5QeL5rA2Xpke0_YrY6ClWeAY5PBYuxIjYY42E7aqofQo1xXnV4ezJ4Ytd58sF_4aKT4W35PZ0"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "MANROPE",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#135bec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "05ac7db5332d403cba89f2da6358c078",
+          "sourceScreen": "projects/11910691816292446637/screens/05ac7db5332d403cba89f2da6358c078",
+          "x": -1038,
+          "y": -1464,
+          "width": 390,
+          "height": 1472
+        },
+        {
+          "id": "14911a8377f343c3a655da626b2b0ca5",
+          "sourceScreen": "projects/11910691816292446637/screens/14911a8377f343c3a655da626b2b0ca5",
+          "y": 1280,
+          "width": 390,
+          "height": 991
+        },
+        {
+          "id": "1ec87d35660840c28308224ef4940202",
+          "sourceScreen": "projects/11910691816292446637/screens/1ec87d35660840c28308224ef4940202",
+          "x": 1437,
+          "y": -1505,
+          "width": 390,
+          "height": 982
+        },
+        {
+          "id": "2018777cbcdf4d088d5c0a88456351f8",
+          "sourceScreen": "projects/11910691816292446637/screens/2018777cbcdf4d088d5c0a88456351f8",
+          "x": 1042,
+          "y": 1556,
+          "width": 390,
+          "height": 1128
+        },
+        {
+          "id": "5a8cd745dc2d40778bc1af7fc6d4180b",
+          "sourceScreen": "projects/11910691816292446637/screens/5a8cd745dc2d40778bc1af7fc6d4180b",
+          "x": 1644,
+          "y": 199,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "704f2d5fe49f40b8b848125c9ddf66b3",
+          "sourceScreen": "projects/11910691816292446637/screens/704f2d5fe49f40b8b848125c9ddf66b3",
+          "x": 2743,
+          "y": -699,
+          "width": 390,
+          "height": 1371
+        },
+        {
+          "id": "7d81daa9f36e41b5acdbad8218f7fbd6",
+          "sourceScreen": "projects/11910691816292446637/screens/7d81daa9f36e41b5acdbad8218f7fbd6",
+          "x": 197,
+          "y": -1495,
+          "width": 390,
+          "height": 1014
+        },
+        {
+          "id": "80842fcee5314621a2094c1102990b61",
+          "sourceScreen": "projects/11910691816292446637/screens/80842fcee5314621a2094c1102990b61",
+          "y": 2387,
+          "width": 390,
+          "height": 1588
+        },
+        {
+          "id": "865e9b00944f4210959ccb21614cde68",
+          "sourceScreen": "projects/11910691816292446637/screens/865e9b00944f4210959ccb21614cde68",
+          "x": 1655,
+          "y": 1221,
+          "width": 390,
+          "height": 942
+        },
+        {
+          "id": "9ad170672b4f46f2aff6d751ea100eee",
+          "sourceScreen": "projects/11910691816292446637/screens/9ad170672b4f46f2aff6d751ea100eee",
+          "x": 912,
+          "y": 2739,
+          "width": 390,
+          "height": 982
+        },
+        {
+          "id": "a2d847bd341444c1af49d0733963699b",
+          "sourceScreen": "projects/11910691816292446637/screens/a2d847bd341444c1af49d0733963699b",
+          "x": 894,
+          "y": -1541,
+          "width": 390,
+          "height": 1126
+        },
+        {
+          "id": "d3917ecb2a664d36b06bd3d4b66f0cf4",
+          "sourceScreen": "projects/11910691816292446637/screens/d3917ecb2a664d36b06bd3d4b66f0cf4",
+          "x": -431,
+          "y": 1730,
+          "width": 390,
+          "height": 1904
+        },
+        {
+          "id": "dac89c7d13ba4a8c9681bbbf8b394bd0",
+          "sourceScreen": "projects/11910691816292446637/screens/dac89c7d13ba4a8c9681bbbf8b394bd0",
+          "x": -878,
+          "y": 2319,
+          "width": 390,
+          "height": 1330
+        },
+        {
+          "id": "ea4e81b4051a43a7828cb0d3a7391d55",
+          "sourceScreen": "projects/11910691816292446637/screens/ea4e81b4051a43a7828cb0d3a7391d55",
+          "x": -454,
+          "y": 159,
+          "width": 390,
+          "height": 1158
+        },
+        {
+          "id": "ecccfc6d6e4344abbe908030f768a8a3",
+          "sourceScreen": "projects/11910691816292446637/screens/ecccfc6d6e4344abbe908030f768a8a3",
+          "x": 970,
+          "y": 192,
+          "width": 390,
+          "height": 1253
+        },
+        {
+          "id": "f39f17e7bacd4e92be937c818abdebb0",
+          "sourceScreen": "projects/11910691816292446637/screens/f39f17e7bacd4e92be937c818abdebb0",
+          "x": 407,
+          "y": 2532,
+          "width": 390,
+          "height": 1326
+        },
+        {
+          "id": "fa79dca0be5c4b34b9e5def31af7bc17",
+          "sourceScreen": "projects/11910691816292446637/screens/fa79dca0be5c4b34b9e5def31af7bc17",
+          "x": 246,
+          "y": 142,
+          "width": 390,
+          "height": 890
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/6790526629538013097",
+      "title": "Project Health Overview",
+      "visibility": "PRIVATE",
+      "createTime": "2026-01-21T13:12:34.941883Z",
+      "updateTime": "2026-01-21T13:16:54.410072Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/6790526629538013097/files/a39fd23982944e7da8870cd6a04c3b04",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uipY9eGgJyAOP26E3UwrzIP4JJ2ipfPLXnC_bDA_I9ShiVP1Blm7iiAur4uAFjLI7w8cDzjzeYewy3TTx6IUraaL5zm1PjJZFHKfqkZKlkn0se28gcGcyP3E9qQFHs5jpp5O-V2OOovgEsdw47w0DGjX2V-2W6Hjq4gRxhWVXCr9BIoSoYDgQVn_2MKFrjBPdsWFwzgU4YMcxUYgtVZZGj7meTa1YzVJlt-H4MrLaDvl8v5uJH7iaKIo54"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#136dec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "1c42f9f065824fc1b0713e17dd4b0eee",
+          "sourceScreen": "projects/6790526629538013097/screens/1c42f9f065824fc1b0713e17dd4b0eee",
+          "x": 454,
+          "width": 390,
+          "height": 1296
+        },
+        {
+          "id": "1d27c2630ad44ee1a0552c501f6a0cee",
+          "sourceScreen": "projects/6790526629538013097/screens/1d27c2630ad44ee1a0552c501f6a0cee",
+          "width": 390,
+          "height": 1239
+        },
+        {
+          "id": "3f15fd4af72a453a814a59b37e1774c1",
+          "sourceScreen": "projects/6790526629538013097/screens/3f15fd4af72a453a814a59b37e1774c1",
+          "x": 1816,
+          "y": 108
+        },
+        {
+          "id": "4e03534e8b1f4a42a1d84013284aa4aa",
+          "sourceScreen": "projects/6790526629538013097/screens/4e03534e8b1f4a42a1d84013284aa4aa",
+          "x": 454,
+          "y": 1552,
+          "width": 390,
+          "height": 1291
+        },
+        {
+          "id": "a750d48a8545452f9086aff496b46cf5",
+          "sourceScreen": "projects/6790526629538013097/screens/a750d48a8545452f9086aff496b46cf5",
+          "y": 1552,
+          "width": 390,
+          "height": 1485
+        },
+        {
+          "id": "e53f480fc5b948b0b9baae83f0a0c324",
+          "sourceScreen": "projects/6790526629538013097/screens/e53f480fc5b948b0b9baae83f0a0c324",
+          "x": 1054,
+          "y": 87
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/4853467333352546998",
+      "title": "Engineering Blueprint About Screen",
+      "visibility": "PRIVATE",
+      "createTime": "2026-01-13T08:21:39.416863Z",
+      "updateTime": "2026-01-13T08:30:39.988108Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/4853467333352546998/files/3bc2b4bd2e394b489d9876d7dfeb972f",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugltBfj5VJtRudFLSqr9vZILVNc6sCaeJkaZqSn_ZCvxqlskSG-34HrZhoJGLeaYn5t0mMopNdS-A1xOjSenqcpfhURaHZIgzLbeT5ZuvC-Q2tgqagkf1lDRPkAjIYIBPAVpXshzCHvy4MVr4uWshxw22-2XLmQISx8d7dvyc31tS-wllzuucjR5FM_t95_WoOZauNnb29lZ3JapfDxk7SUBrZo46tuNwsUlicJ-18yWIbRy2O7YAVEPlw"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "SPACE_GROTESK",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#135bec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "36380d850950415791d0b944baf5f9b3",
+          "sourceScreen": "projects/4853467333352546998/screens/210f1a54a8a84a10aabb2d3e9379cb34",
+          "x": 1578,
+          "width": 390,
+          "height": 212
+        },
+        {
+          "id": "3f039c67774740a5ab6af6a3c1b95a89",
+          "sourceScreen": "projects/4853467333352546998/screens/3f039c67774740a5ab6af6a3c1b95a89",
+          "x": 2032,
+          "width": 390,
+          "height": 212
+        },
+        {
+          "id": "49dbb5f2ac5a417e80215c7da5f42874",
+          "sourceScreen": "projects/4853467333352546998/screens/49dbb5f2ac5a417e80215c7da5f42874",
+          "x": 4298,
+          "y": -35,
+          "width": 390,
+          "height": 698
+        },
+        {
+          "id": "685c06f89c8f436a80cc1288c198ee25",
+          "sourceScreen": "projects/4853467333352546998/screens/685c06f89c8f436a80cc1288c198ee25",
+          "x": 3390,
+          "y": -35,
+          "width": 390,
+          "height": 698
+        },
+        {
+          "id": "80a6ebf7a1e54887a1c84e9454df4a04",
+          "sourceScreen": "projects/4853467333352546998/screens/80a6ebf7a1e54887a1c84e9454df4a04",
+          "x": 2940,
+          "width": 390,
+          "height": 212
+        },
+        {
+          "id": "88208ffe425d42a6b5a11caf15ed0c66",
+          "sourceScreen": "projects/4853467333352546998/screens/88208ffe425d42a6b5a11caf15ed0c66",
+          "x": 1576,
+          "width": 390,
+          "height": 698,
+          "hidden": true
+        },
+        {
+          "id": "8a373f88-a745-4157-8012-4202497e1533",
+          "sourceScreen": "projects/4853467333352546998/screens/14159607849540701742",
+          "y": 3993,
+          "width": 1512,
+          "height": 3737
+        },
+        {
+          "id": "9d4dec881fe54c148dc43b491ea18081",
+          "sourceScreen": "projects/4853467333352546998/screens/9d4dec881fe54c148dc43b491ea18081",
+          "x": 2486,
+          "width": 390,
+          "height": 212
+        },
+        {
+          "id": "b608a4c59c2b413a914836b83331dd6d",
+          "sourceScreen": "projects/4853467333352546998/screens/b608a4c59c2b413a914836b83331dd6d",
+          "x": 3822,
+          "y": -35
+        },
+        {
+          "id": "c33a27ca-a9d6-46d3-af00-c8042c0b22c8",
+          "sourceScreen": "projects/4853467333352546998/screens/10106863582266810259",
+          "width": 1512,
+          "height": 3737
+        },
+        {
+          "id": "daab986d445343babe005bca64238a31",
+          "sourceScreen": "projects/4853467333352546998/screens/daab986d445343babe005bca64238a31",
+          "x": 5208,
+          "width": 390,
+          "height": 698,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/16663978734955797118",
+      "visibility": "PRIVATE",
+      "createTime": "2025-10-18T16:07:27.607005Z",
+      "updateTime": "2025-10-18T16:08:27.853402Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "origin": "STITCH",
+      "designTheme": {},
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/18156065488264556188",
+      "title": "design the same layout",
+      "visibility": "PRIVATE",
+      "createTime": "2025-10-07T16:52:28.057086Z",
+      "updateTime": "2025-10-08T04:10:34.167798Z",
+      "projectType": "IMAGE_TO_UI",
+      "thumbnailScreenshot": {
+        "name": "projects/18156065488264556188/files/e8c0724e151a440a98f996392476ac32",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujzGtk87xiLfHdWfPShZ17vOt571vB5UBjCKkyD_JWWE3YP3RiC1Y4vyd-hWXWjRoGVcrZtlaD_uB-_qXgO0CEEUi9n-jjJF1tDrOfhvxtA-llQ8dfW4VBs-nSxWcQzhJFHSd2YBbqXf3YN5etP_atQ9sB-7jG3mwJeySsSq6QAoG5X-fHHIbukGnvxaqncnJIVneOg_6T84uciY07z4LBNrFqujpNp13spOJ5Bj6Y5cTS_vwPe2GlzCRqM"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "SPLINE_SANS",
+        "roundness": "ROUND_FULL",
+        "customColor": "#38e07b",
+        "saturation": 2
+      },
+      "screenInstances": [
+        {
+          "id": "151e7d9744af47e0be104cd51e01274f",
+          "sourceScreen": "projects/18156065488264556188/screens/151e7d9744af47e0be104cd51e01274f",
+          "x": -5360,
+          "y": -1024,
+          "width": 390,
+          "height": 1549,
+          "hidden": true
+        },
+        {
+          "id": "3711d2ce1a1f463cbc29e79139f3d351",
+          "sourceScreen": "projects/18156065488264556188/screens/3711d2ce1a1f463cbc29e79139f3d351",
+          "x": -4880,
+          "y": -588,
+          "width": 390,
+          "height": 1709
+        },
+        {
+          "id": "6d3fb6ec7bf943eb9ecadfb2fbb5195e",
+          "sourceScreen": "projects/18156065488264556188/screens/6d3fb6ec7bf943eb9ecadfb2fbb5195e",
+          "x": -6024,
+          "y": -593,
+          "width": 390,
+          "height": 1629
+        },
+        {
+          "id": "9d0037243a5446959737fcb9dedfeee8",
+          "sourceScreen": "projects/18156065488264556188/screens/9d0037243a5446959737fcb9dedfeee8",
+          "x": -5561,
+          "y": -593,
+          "width": 390,
+          "height": 1693
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/13941575281097911273",
+      "title": "Home: Developer Portfolio",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-29T16:15:23.124433Z",
+      "updateTime": "2025-09-29T16:18:58.967471Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/13941575281097911273/files/d93f0b8447b546b1a4f1662c341dcace",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugghksJYmmKgfg4WhyeFjebsndCrD78Enz4NQKdzY06fGfxqBZQdLWTzPdz_NSF-TLcZK2_tor9nh_LivQJmsPyBF0ABHF1IhXIuwrEuahQgy5Alw4q9EYRrgMKvFVA2Ee2wnu5Rh1rSBfW4q9AK9Uz-Oldx5_usPcNsopQvT--r3OBL-W97424_Ha_f2X_6F7Kb5kUzLvPvlyOywciWTPJ_pz_fqU9-gsKMNQZfAtwFDqwZ91M5vMHRaer"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "SPACE_GROTESK",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#f2cc0d",
+        "saturation": 2
+      },
+      "screenInstances": [
+        {
+          "id": "041ec5a0db5045c782a376e613cb89cb",
+          "sourceScreen": "projects/13941575281097911273/screens/041ec5a0db5045c782a376e613cb89cb",
+          "x": -174,
+          "y": 1352
+        },
+        {
+          "id": "d622c1b2416f409ab662b701b90477ec",
+          "sourceScreen": "projects/13941575281097911273/screens/d622c1b2416f409ab662b701b90477ec",
+          "hidden": true
+        },
+        {
+          "id": "eaa14a5244cf4b129dd5fcf09a593fdf",
+          "sourceScreen": "projects/13941575281097911273/screens/eaa14a5244cf4b129dd5fcf09a593fdf",
+          "y": 864,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/14408131421003926316",
+      "title": "Rummy Game Lobby",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-27T11:15:42.991931Z",
+      "updateTime": "2025-09-27T11:17:47.302586Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/14408131421003926316/files/b3a30fe6318d461f9ff3524a43339be8",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiCCCliIIHD2DAvBXNtUWtz-ZHa9U0-ciaxHAFuQ-kxfQsld1Jy-r2NUgPyGqV2czdb1yKA5fIj_bKQh7-cr5vNPEMojkl0XFKro60abiMzKITZ5qxyvqAh_kPLvJfj1iEkDNcRbNIkmqFukfGf-ARG4WBgbII_HAq_2n6DOY8fbxooPUwAeZkFGjz0fgME1l_Pr9d0fbwm9D4RiYVsb5Ku5aNZegRbzh2a32773LTtNTgExmkqu3Bza10"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "PLUS_JAKARTA_SANS",
+        "roundness": "ROUND_TWELVE",
+        "customColor": "#f6c34c",
+        "saturation": 2
+      },
+      "screenInstances": [
+        {
+          "id": "5b56521fbf0545c08c3cbd4255d29f4a",
+          "sourceScreen": "projects/14408131421003926316/screens/5b56521fbf0545c08c3cbd4255d29f4a"
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/12374825042677553502",
+      "title": "Location Fetcher",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-27T07:51:21.553778Z",
+      "updateTime": "2025-09-27T07:58:37.415737Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/12374825042677553502/files/277293464fbf4c12918e043cb3607406",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ui8t_xpahmbJY0ecvylzZN0ONNmjAs-Tn4tRYsBe9UATuBiaF6CfpvwPEyJum0jBx1Yyk9CxxgLzwvA4pxMyllT_4cS46yfXCx5OapSlwUEy9SuMF2gzlyEzaAvhbb1bfpsCrJH5TJHHHgBkUP5umefx0c0XBolbORNNHBkpuGFg1FF376uuLe8YsdcJH7vwvrInAHh2_FUMNUDFJMVyIs63UkP_yS_LVK246EtcJXt3qfvaJDg1p-vG0c"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#137fec",
+        "saturation": 2
+      },
+      "screenInstances": [
+        {
+          "id": "3da7266b0311412f929c938de84652a2",
+          "sourceScreen": "projects/12374825042677553502/screens/3da7266b0311412f929c938de84652a2",
+          "x": -114,
+          "y": 1115
+        },
+        {
+          "id": "525a7065fdbf4dcfb7b0cf327bbca5ed",
+          "sourceScreen": "projects/12374825042677553502/screens/525a7065fdbf4dcfb7b0cf327bbca5ed",
+          "x": 421,
+          "y": 277,
+          "width": 390,
+          "height": 884,
+          "hidden": true
+        },
+        {
+          "id": "6fc98026c81c457887257ac53bec8fac",
+          "sourceScreen": "projects/12374825042677553502/screens/6fc98026c81c457887257ac53bec8fac",
+          "x": 885,
+          "y": 277,
+          "width": 390,
+          "height": 884,
+          "hidden": true
+        },
+        {
+          "id": "8a49575bae514453860fdebaba191369",
+          "sourceScreen": "projects/12374825042677553502/screens/8a49575bae514453860fdebaba191369",
+          "x": -2,
+          "y": 277,
+          "width": 390,
+          "height": 884,
+          "hidden": true
+        },
+        {
+          "id": "ca311176ee5944e381c2fa30b67d571d",
+          "sourceScreen": "projects/12374825042677553502/screens/ca311176ee5944e381c2fa30b67d571d",
+          "x": 429,
+          "y": 277,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/8666910960143165",
+      "title": "{\n\n  \"primary\": \"#0B1A2B\",\n\n  \"secondary\": \"#123057\",\n\n  \"accent\": \"#2AB74A\",\n\n  \"highlight\": \"#D4A441\",\n\n  \"textPrimary\": \"#FFFFFF\",\n\n  \"textSecondary\": \"#9CA3AF\",\n\n  \"info\": \"#A4C7F7\",\n\n  \"divider\": \"#1E3C62\"\n\n}\n\n\n\n\n\nConsidering these color code desing the screens and also include game type selection\n\nPoints rummy, 51 pool, 101 pool, 201 pool, bo1, bo2 and bo3",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-24T11:07:57.130357Z",
+      "updateTime": "2025-09-24T11:17:38.145005Z",
+      "projectType": "IMAGE_TO_UI",
+      "thumbnailScreenshot": {
+        "name": "projects/8666910960143165/files/de47a3b0bcd346bdb9f8d330c64e256e",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uivERyuOkPyCWgiYJCjnK2ZUqfSSFc_bMHndk8LbbjWlwivU_LSVV1qJoQ93KHTryf8SgQV2o0zIQQ3R3Zm1O5XvfQtg9IOGaxMGrGz0XvwQr9fh8KJMb02j9UOjBXRdLbotisacpWfdCC7etWxmelX9pZMkfesarY0jwNDdpxk0izBRBvlPuzSs3zQEY0m_CaGBhSTz4Ut__azqfBTOBNC8-O9syHV_SsKLni5ww3cCZfWerCn7w"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "SPACE_GROTESK",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#2ab74d",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "0a752d0edf944f3187a52ae783341403",
+          "sourceScreen": "projects/8666910960143165/screens/0a752d0edf944f3187a52ae783341403"
+        },
+        {
+          "id": "301425c93cdc4b299cef587e211dafe4",
+          "sourceScreen": "projects/8666910960143165/screens/301425c93cdc4b299cef587e211dafe4",
+          "y": 1856
+        },
+        {
+          "id": "9cd28e3d4e304f31a4f017a37b1bd374",
+          "sourceScreen": "projects/8666910960143165/screens/9cd28e3d4e304f31a4f017a37b1bd374",
+          "y": 4660
+        },
+        {
+          "id": "ab6573ef4b8a4ac992a35d9a42db759a",
+          "sourceScreen": "projects/8666910960143165/screens/ab6573ef4b8a4ac992a35d9a42db759a",
+          "y": 3712
+        },
+        {
+          "id": "ad000387219740cebe527720d32318cc",
+          "sourceScreen": "projects/8666910960143165/screens/ad000387219740cebe527720d32318cc",
+          "y": 948
+        },
+        {
+          "id": "c35c0b40586a416f99ec465563d51420",
+          "sourceScreen": "projects/8666910960143165/screens/c35c0b40586a416f99ec465563d51420",
+          "y": 2764
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/10601543474781881613",
+      "title": "Two different screen one for creating game and one for joining",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-24T10:57:09.008365Z",
+      "updateTime": "2025-09-24T11:06:49.726752Z",
+      "projectType": "IMAGE_TO_UI",
+      "thumbnailScreenshot": {
+        "name": "projects/10601543474781881613/files/163877ff0c5a4ee98093bf69eaf97a59",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugzo1-Fq4P57CEhN5mbaqQVQ4HmsMO9LOD2xC3B_pIgYCgdrXr_1oilcRIxH-oQhfEI4AshVPhY33YS8hzzJv8jEsK5j9RiiVtA4I-MjEy6GHXKHgfpJnS6gPix3qR6vdHowQJLqGENxUsTM-ZX7y04kIpLLTpZK-nudPe_BiTweBiKL7DBUyjn3h6BhM7uqyJkuAlXzz6FtLLqnx3J_vIXSTBvbrnksg2n4-Vw9WIDkzlZ6PCB33G0Nco"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "DARK",
+        "font": "SPACE_GROTESK",
+        "roundness": "ROUND_TWELVE",
+        "customColor": "#1919e6",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "1deb31dc5f894e27a0214c4e61953b95",
+          "sourceScreen": "projects/10601543474781881613/screens/1deb31dc5f894e27a0214c4e61953b95",
+          "y": 5688
+        },
+        {
+          "id": "5020d30dc4b14233a79a0bc4302ed54e",
+          "sourceScreen": "projects/10601543474781881613/screens/5020d30dc4b14233a79a0bc4302ed54e",
+          "y": 2844
+        },
+        {
+          "id": "811aa9fb88f045abafac903646bc2fd9",
+          "sourceScreen": "projects/10601543474781881613/screens/811aa9fb88f045abafac903646bc2fd9"
+        },
+        {
+          "id": "8db5f7f93b3d40afbdcd1dc448338077",
+          "sourceScreen": "projects/10601543474781881613/screens/8db5f7f93b3d40afbdcd1dc448338077",
+          "y": 3792
+        },
+        {
+          "id": "a7edf5e421c3489083ab15a700fb66da",
+          "sourceScreen": "projects/10601543474781881613/screens/a7edf5e421c3489083ab15a700fb66da",
+          "y": 4740
+        },
+        {
+          "id": "bc7cd63106bf4e18ab9c71f9d0194cf1",
+          "sourceScreen": "projects/10601543474781881613/screens/bc7cd63106bf4e18ab9c71f9d0194cf1",
+          "y": 1896
+        },
+        {
+          "id": "c77eb753f16c46e6a17e66746b3a1840",
+          "sourceScreen": "projects/10601543474781881613/screens/c77eb753f16c46e6a17e66746b3a1840",
+          "y": 948
+        },
+        {
+          "id": "f48d27e2ef714cef97bb35856367e496",
+          "sourceScreen": "projects/10601543474781881613/screens/f48d27e2ef714cef97bb35856367e496",
+          "x": 454,
+          "y": 5688
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/13612447318688458010",
+      "title": "Today View",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-23T09:31:37.593674Z",
+      "updateTime": "2025-09-23T09:47:38.296197Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/13612447318688458010/files/0ce3564f3f1843958a5af02ba6813edf",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uj8F7Xhd2TecNpChm0sJN1ikZFdEWEKo50-uX_3rXZ-cRLu4HBiAZyGzdViij_3yKht-_nKUk36X2r1bfIjkfgqpojMWM2vtfq126kOuPB3_0rvlEtOTbv93gMebeddKZ_SvuxNxbuQwwTHMvrkBggy5zXwyGc85ZN0gAfyJN5oP0rVUSQgMqNUsLLlPnJPFoZbGwOIdO6pFhhBGC51wYuRV2PZBFW6RZuooh7tjS_qpmHNI3ovU8RIN0s"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#137fec",
+        "saturation": 2
+      },
+      "screenInstances": [
+        {
+          "id": "1188da4f2bab4d208b656cd1edb4b610",
+          "sourceScreen": "projects/13612447318688458010/screens/1188da4f2bab4d208b656cd1edb4b610",
+          "x": 2688,
+          "y": 2404
+        },
+        {
+          "id": "2fbc9708730e4e34b8bad63a6bb62ed9",
+          "sourceScreen": "projects/13612447318688458010/screens/2fbc9708730e4e34b8bad63a6bb62ed9",
+          "y": 2404
+        },
+        {
+          "id": "335bf0923e5c4546977cd5e78f24cfda",
+          "sourceScreen": "projects/13612447318688458010/screens/335bf0923e5c4546977cd5e78f24cfda",
+          "x": 1344,
+          "y": 1229
+        },
+        {
+          "id": "3dfd7109cd2f4422808a786a241983dd",
+          "sourceScreen": "projects/13612447318688458010/screens/3dfd7109cd2f4422808a786a241983dd",
+          "x": 2688
+        },
+        {
+          "id": "3f3b9efeef0341e989b9ba64fda19cd3",
+          "sourceScreen": "projects/13612447318688458010/screens/3f3b9efeef0341e989b9ba64fda19cd3",
+          "y": 3268
+        },
+        {
+          "id": "4c0cb8141fda4febabeed0f8a1dd7916",
+          "sourceScreen": "projects/13612447318688458010/screens/4c0cb8141fda4febabeed0f8a1dd7916",
+          "x": 1344,
+          "y": 2404
+        },
+        {
+          "id": "4c8bf1995a2041dc8f4b906130fa7b99",
+          "sourceScreen": "projects/13612447318688458010/screens/4c8bf1995a2041dc8f4b906130fa7b99",
+          "x": 2688,
+          "y": 1229
+        },
+        {
+          "id": "4d5d392c732f4729b863dda22df258a9",
+          "sourceScreen": "projects/13612447318688458010/screens/4d5d392c732f4729b863dda22df258a9",
+          "y": 4191
+        },
+        {
+          "id": "73358b520d81427f81d03e42798bc4d8",
+          "sourceScreen": "projects/13612447318688458010/screens/73358b520d81427f81d03e42798bc4d8",
+          "x": 1344
+        },
+        {
+          "id": "7f1f1879fe364001ae0f8207b931b458",
+          "sourceScreen": "projects/13612447318688458010/screens/7f1f1879fe364001ae0f8207b931b458"
+        },
+        {
+          "id": "9745c9d68c5543f6afabc7d65260d3c3",
+          "sourceScreen": "projects/13612447318688458010/screens/9745c9d68c5543f6afabc7d65260d3c3",
+          "x": 4032
+        },
+        {
+          "id": "c0c035baf12a4e8685f93b32260722a5",
+          "sourceScreen": "projects/13612447318688458010/screens/c0c035baf12a4e8685f93b32260722a5",
+          "x": 6720
+        },
+        {
+          "id": "c18ff845f7844b0e96b60b352476fc5e",
+          "sourceScreen": "projects/13612447318688458010/screens/c18ff845f7844b0e96b60b352476fc5e",
+          "y": 1229
+        },
+        {
+          "id": "cfa3d0cce8c14c6bbe44cdc293918441",
+          "sourceScreen": "projects/13612447318688458010/screens/cfa3d0cce8c14c6bbe44cdc293918441",
+          "x": 5376
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/5379161575771709240",
+      "title": "User List",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-23T09:07:53.433190Z",
+      "updateTime": "2025-09-23T09:31:34.224334Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/5379161575771709240/files/bcbb9ce220e14ef59fd60631c094aabf",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujMOlAMK9mQrJATB8WrqmCwjvgxuDUZgAbIHfwrpnembX3ORX7lWjV70aAjWIGfjlBZRWVAkUjSU8TaMo9QupCAID-gMZdzEcM-nYSRx6Rea1I09hT1ByAlTM_rEPxPuIZmyaSnpnvmpzVH-0gUtPMYpIiUfFgNXOqmUw4oKzDJ1E3hr-iOvaMVuzI-HVFkdjbMln501qLCwe53_vARCQidwxNJWcaQaLEzEhMp08QHFa9UE3qBcj-fCg"
+      },
+      "origin": "STITCH",
+      "deviceType": "DESKTOP",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "INTER",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#138aec",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "2c5a6f770e28469ba7e41f187575c0e1",
+          "sourceScreen": "projects/5379161575771709240/screens/2c5a6f770e28469ba7e41f187575c0e1",
+          "y": 864
+        },
+        {
+          "id": "a39bcbb653c44708b3ef03722cee09a5",
+          "sourceScreen": "projects/5379161575771709240/screens/a39bcbb653c44708b3ef03722cee09a5",
+          "hidden": true
+        },
+        {
+          "id": "c4ea65b10c1c4a86961f456eb98fde67",
+          "sourceScreen": "projects/5379161575771709240/screens/c4ea65b10c1c4a86961f456eb98fde67",
+          "x": -53,
+          "y": 57,
+          "width": 1280,
+          "height": 800
+        },
+        {
+          "id": "f7fcacdc21eb432daaa7c28dda6f2b05",
+          "sourceScreen": "projects/5379161575771709240/screens/f7fcacdc21eb432daaa7c28dda6f2b05",
+          "x": -37,
+          "y": 1114,
+          "width": 1280,
+          "height": 800
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/3726063121394347916",
+      "title": "Desing the same UI",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-19T09:09:51.066730Z",
+      "updateTime": "2025-09-22T11:39:37.256491Z",
+      "projectType": "IMAGE_TO_UI",
+      "thumbnailScreenshot": {
+        "name": "projects/3726063121394347916/files/40e3432302b9411ca84d044d70815d96",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujOypHkOG31Sj9nAY5ckn2k0H9acBGi0CrPVy8nBElV-2fkeo67lQaznd-aD6ObnZshNH46lKpH30ZGt2i8MQJFl3nYBqC7sdyKSTb-yjDkAv_bj0gHVk6q0XOd0oAB2c5zfR_CjDcmWItAS2Y3EkspGKE6QwUkZSHBOXVvbNynUsS6twwdO0XFCMNfGC7FmkI2Lk-nJgdQDY3spriWwIUzWVvsN3blChBF_SPulq00xtMXKypDPbf_Eq8"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "PLUS_JAKARTA_SANS",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#ea2a33",
+        "saturation": 2
+      },
+      "screenInstances": [
+        {
+          "id": "0047b7ba8cee45daa6ee43122ddc77b2",
+          "sourceScreen": "projects/3726063121394347916/screens/0047b7ba8cee45daa6ee43122ddc77b2",
+          "x": 1743,
+          "y": 25839,
+          "width": 390,
+          "height": 1063
+        },
+        {
+          "id": "027f621b4508437abd9e4290644051d4",
+          "sourceScreen": "projects/3726063121394347916/screens/027f621b4508437abd9e4290644051d4",
+          "y": 17380,
+          "hidden": true
+        },
+        {
+          "id": "0480953a17844d25bf2dec0c1754f528",
+          "sourceScreen": "projects/3726063121394347916/screens/0480953a17844d25bf2dec0c1754f528",
+          "y": 8713,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "04b4176963724ab5957b0cac299350a9",
+          "sourceScreen": "projects/3726063121394347916/screens/04b4176963724ab5957b0cac299350a9",
+          "width": 390,
+          "height": 780,
+          "hidden": true
+        },
+        {
+          "id": "0607bd35238945cd9fa6ab869e18edc6",
+          "sourceScreen": "projects/3726063121394347916/screens/0607bd35238945cd9fa6ab869e18edc6",
+          "x": 534,
+          "y": 10647,
+          "width": 390,
+          "height": 844,
+          "hidden": true
+        },
+        {
+          "id": "09e38dcd1fc049119fb528611f2d386d",
+          "sourceScreen": "projects/3726063121394347916/screens/09e38dcd1fc049119fb528611f2d386d",
+          "x": 1362,
+          "y": 21499,
+          "width": 390,
+          "height": 1256
+        },
+        {
+          "id": "0c7091f6876f42a6871860455b68f7f1",
+          "sourceScreen": "projects/3726063121394347916/screens/0c7091f6876f42a6871860455b68f7f1",
+          "y": 13300,
+          "hidden": true
+        },
+        {
+          "id": "147ff40b20694016a88ec21a8b41b2e7",
+          "sourceScreen": "projects/3726063121394347916/screens/147ff40b20694016a88ec21a8b41b2e7",
+          "y": 14826,
+          "width": 390,
+          "height": 780,
+          "hidden": true
+        },
+        {
+          "id": "18329a08235b4400ba32cc4210d4c480",
+          "sourceScreen": "projects/3726063121394347916/screens/18329a08235b4400ba32cc4210d4c480",
+          "y": 7765,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "1f1d072c41654e9f87b86ec9719287c1",
+          "sourceScreen": "projects/3726063121394347916/screens/1f1d072c41654e9f87b86ec9719287c1",
+          "x": 314,
+          "y": 11608,
+          "width": 417,
+          "height": 977,
+          "hidden": true
+        },
+        {
+          "id": "22bdf71174d64e3690ce2b375f651605",
+          "sourceScreen": "projects/3726063121394347916/screens/22bdf71174d64e3690ce2b375f651605",
+          "x": 453,
+          "y": 10609,
+          "hidden": true
+        },
+        {
+          "id": "22ef4379d1bd4a6d879119216b18ebbd",
+          "sourceScreen": "projects/3726063121394347916/screens/22ef4379d1bd4a6d879119216b18ebbd",
+          "y": 25839,
+          "width": 390,
+          "height": 1187
+        },
+        {
+          "id": "24a7650983ec45e79719c52fda485b16",
+          "sourceScreen": "projects/3726063121394347916/screens/24a7650983ec45e79719c52fda485b16",
+          "y": 27282,
+          "width": 390,
+          "height": 978
+        },
+        {
+          "id": "2be3ca2cfb3f45bea2709ddf8239d29b",
+          "sourceScreen": "projects/3726063121394347916/screens/2be3ca2cfb3f45bea2709ddf8239d29b",
+          "x": 1362,
+          "y": 18716,
+          "width": 390,
+          "height": 1191
+        },
+        {
+          "id": "2c1c2cfd361f4f22b27d37e646886d1f",
+          "sourceScreen": "projects/3726063121394347916/screens/2c1c2cfd361f4f22b27d37e646886d1f",
+          "x": 311,
+          "y": 11611,
+          "hidden": true
+        },
+        {
+          "id": "2fbd87edd51748b78e8a6a01740a014d",
+          "sourceScreen": "projects/3726063121394347916/screens/2fbd87edd51748b78e8a6a01740a014d",
+          "x": 827,
+          "y": 11604,
+          "width": 407,
+          "height": 981,
+          "hidden": true
+        },
+        {
+          "id": "44ca1c527c614f5287391763c2ab5f33",
+          "sourceScreen": "projects/3726063121394347916/screens/44ca1c527c614f5287391763c2ab5f33",
+          "x": 701,
+          "y": 10617,
+          "width": 409,
+          "height": 923
+        },
+        {
+          "id": "44ca1c527c614f5287391763c2ab5f33-1758275633400",
+          "sourceScreen": "projects/3726063121394347916/screens/44ca1c527c614f5287391763c2ab5f33",
+          "x": -608,
+          "y": 11606,
+          "width": 447,
+          "height": 1125
+        },
+        {
+          "id": "4d13475d68f54cdcbbd2694b041455a6",
+          "sourceScreen": "projects/3726063121394347916/screens/4d13475d68f54cdcbbd2694b041455a6",
+          "y": 16020,
+          "hidden": true
+        },
+        {
+          "id": "55c792d62f6c4fcd931f0c3a6c3a0d60",
+          "sourceScreen": "projects/3726063121394347916/screens/55c792d62f6c4fcd931f0c3a6c3a0d60",
+          "x": -1481,
+          "y": 11606,
+          "width": 390,
+          "height": 1122
+        },
+        {
+          "id": "5afce2dd09b54acb84a89248b008e3b5",
+          "sourceScreen": "projects/3726063121394347916/screens/5afce2dd09b54acb84a89248b008e3b5",
+          "y": 18716,
+          "width": 390,
+          "height": 910
+        },
+        {
+          "id": "5d07251bab5f44718d04060aaae096f2",
+          "sourceScreen": "projects/3726063121394347916/screens/5d07251bab5f44718d04060aaae096f2",
+          "x": 488,
+          "y": 11606,
+          "width": 390,
+          "height": 1124,
+          "hidden": true
+        },
+        {
+          "id": "62d84254880946fe9e0bef641ec60814",
+          "sourceScreen": "projects/3726063121394347916/screens/62d84254880946fe9e0bef641ec60814",
+          "x": 1175,
+          "y": 11606,
+          "width": 445,
+          "height": 1120
+        },
+        {
+          "id": "634b7efd1966481d82acf5e6da421fd8",
+          "sourceScreen": "projects/3726063121394347916/screens/634b7efd1966481d82acf5e6da421fd8",
+          "y": 23165,
+          "width": 390,
+          "height": 1272
+        },
+        {
+          "id": "637b318e4f954a959a028a93d6df795a",
+          "sourceScreen": "projects/3726063121394347916/screens/637b318e4f954a959a028a93d6df795a",
+          "x": 3180,
+          "y": 11606,
+          "width": 390,
+          "height": 1094,
+          "hidden": true
+        },
+        {
+          "id": "69928bdba2b3451f8766b9369a3bd4ce",
+          "sourceScreen": "projects/3726063121394347916/screens/69928bdba2b3451f8766b9369a3bd4ce",
+          "x": 462,
+          "y": 11606,
+          "width": 390,
+          "height": 1438,
+          "hidden": true
+        },
+        {
+          "id": "6a1f826690964590a1108d97727a7341",
+          "sourceScreen": "projects/3726063121394347916/screens/6a1f826690964590a1108d97727a7341",
+          "x": -1981,
+          "y": 11605,
+          "hidden": true
+        },
+        {
+          "id": "6eb81831a31e486ca932218bb7830437",
+          "sourceScreen": "projects/3726063121394347916/screens/6eb81831a31e486ca932218bb7830437",
+          "x": -100,
+          "y": 11608,
+          "width": 390,
+          "height": 1508,
+          "hidden": true
+        },
+        {
+          "id": "6f8568b5f33d4906bed5b4c77c2f7cf8",
+          "sourceScreen": "projects/3726063121394347916/screens/6f8568b5f33d4906bed5b4c77c2f7cf8",
+          "y": 9661,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "72dd5346ecb1456e9abd51bab5e0e142",
+          "sourceScreen": "projects/3726063121394347916/screens/72dd5346ecb1456e9abd51bab5e0e142",
+          "x": 1311,
+          "y": 11605,
+          "width": 392,
+          "height": 978,
+          "hidden": true
+        },
+        {
+          "id": "736de55a129b4c748ec893a1e258ddec",
+          "sourceScreen": "projects/3726063121394347916/screens/736de55a129b4c748ec893a1e258ddec",
+          "x": 868,
+          "y": 25839,
+          "width": 390,
+          "height": 1087
+        },
+        {
+          "id": "73830599c9d848c4abb3c19215b72007",
+          "sourceScreen": "projects/3726063121394347916/screens/73830599c9d848c4abb3c19215b72007",
+          "x": 479,
+          "y": 11597,
+          "width": 390,
+          "height": 1051,
+          "hidden": true
+        },
+        {
+          "id": "739a3ad8e47f4eaa977366a428fade2d",
+          "sourceScreen": "projects/3726063121394347916/screens/739a3ad8e47f4eaa977366a428fade2d",
+          "x": 2576,
+          "y": 11606,
+          "hidden": true
+        },
+        {
+          "id": "7455f87e69a54d4cabe419fd2cda0a71",
+          "sourceScreen": "projects/3726063121394347916/screens/7455f87e69a54d4cabe419fd2cda0a71",
+          "x": 454,
+          "y": 21499,
+          "width": 390,
+          "height": 1272
+        },
+        {
+          "id": "74603bd0afb140aea4e8968a51043ade",
+          "sourceScreen": "projects/3726063121394347916/screens/74603bd0afb140aea4e8968a51043ade",
+          "x": 3040,
+          "y": 11596,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "7a6ab6ef830c458b8cf55c34fb34bf06",
+          "sourceScreen": "projects/3726063121394347916/screens/7a6ab6ef830c458b8cf55c34fb34bf06",
+          "y": 5869,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "7b3644df24e54adba70a8ee4c6d5ea20",
+          "sourceScreen": "projects/3726063121394347916/screens/7b3644df24e54adba70a8ee4c6d5ea20",
+          "x": 324,
+          "y": 12759,
+          "width": 390,
+          "height": 1286
+        },
+        {
+          "id": "7bbf225e6bc240f2971b8dbf30f4eee0",
+          "sourceScreen": "projects/3726063121394347916/screens/7bbf225e6bc240f2971b8dbf30f4eee0",
+          "x": 753,
+          "y": 11610,
+          "width": 390,
+          "height": 1114
+        },
+        {
+          "id": "7c276a203dee4fa3be499b4ab7ccd5e1",
+          "sourceScreen": "projects/3726063121394347916/screens/7c276a203dee4fa3be499b4ab7ccd5e1",
+          "x": 1816,
+          "y": 18716,
+          "width": 390,
+          "height": 1094
+        },
+        {
+          "id": "7c2e55445fd74174bda5dc1194e73bbc",
+          "sourceScreen": "projects/3726063121394347916/screens/7c2e55445fd74174bda5dc1194e73bbc",
+          "y": 21499,
+          "width": 390,
+          "height": 932
+        },
+        {
+          "id": "7d0ec06edb6243e6b47f2ea8cf0cd18f",
+          "sourceScreen": "projects/3726063121394347916/screens/7d0ec06edb6243e6b47f2ea8cf0cd18f",
+          "x": 454,
+          "y": 18716,
+          "width": 390,
+          "height": 990
+        },
+        {
+          "id": "8362aa5e06b049119965653e75ddbf9f",
+          "sourceScreen": "projects/3726063121394347916/screens/8362aa5e06b049119965653e75ddbf9f",
+          "x": 2522,
+          "y": 11606,
+          "width": 391,
+          "height": 1116
+        },
+        {
+          "id": "87b1a374dca94427b08d46aa9479cc6b",
+          "sourceScreen": "projects/3726063121394347916/screens/87b1a374dca94427b08d46aa9479cc6b",
+          "x": -173,
+          "y": 10617,
+          "width": 390,
+          "height": 930
+        },
+        {
+          "id": "9219921961304e5dbe10a012cd5f8a43",
+          "sourceScreen": "projects/3726063121394347916/screens/9219921961304e5dbe10a012cd5f8a43",
+          "x": -298,
+          "y": -2860,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "94a0845a32334f37a06f982a4e9a0015",
+          "sourceScreen": "projects/3726063121394347916/screens/94a0845a32334f37a06f982a4e9a0015",
+          "x": 357,
+          "y": 11597,
+          "width": 447,
+          "height": 1009,
+          "hidden": true
+        },
+        {
+          "id": "9685c5a724504222a6ca9f0f57ef824b",
+          "sourceScreen": "projects/3726063121394347916/screens/9685c5a724504222a6ca9f0f57ef824b",
+          "x": -1961,
+          "y": 11722,
+          "width": 390,
+          "height": 1094,
+          "hidden": true
+        },
+        {
+          "id": "98722643dcf2418db4bb22c08164db3e",
+          "sourceScreen": "projects/3726063121394347916/screens/98722643dcf2418db4bb22c08164db3e",
+          "x": 1671,
+          "y": 11606,
+          "width": 390,
+          "height": 1438
+        },
+        {
+          "id": "996a011eec4d4dc695e633afb40035ae",
+          "sourceScreen": "projects/3726063121394347916/screens/996a011eec4d4dc695e633afb40035ae",
+          "x": 2100,
+          "y": 11610,
+          "width": 390,
+          "height": 1178
+        },
+        {
+          "id": "9bbf34195ff142358608bf613803eadd",
+          "sourceScreen": "projects/3726063121394347916/screens/9bbf34195ff142358608bf613803eadd",
+          "x": -173,
+          "y": 11606,
+          "width": 390,
+          "height": 930,
+          "hidden": true
+        },
+        {
+          "id": "9d33b6b2bd284d85abb68d0e6c36a3fb",
+          "sourceScreen": "projects/3726063121394347916/screens/9d33b6b2bd284d85abb68d0e6c36a3fb",
+          "x": 1368,
+          "y": 11611,
+          "width": 390,
+          "height": 884,
+          "hidden": true
+        },
+        {
+          "id": "9f1daffa80144019b8954b3b7ac3c81b",
+          "sourceScreen": "projects/3726063121394347916/screens/9f1daffa80144019b8954b3b7ac3c81b",
+          "x": 418,
+          "y": 10609,
+          "width": 418,
+          "height": 926,
+          "hidden": true
+        },
+        {
+          "id": "a0ec617f5c7d49ecaf7ae25d674eb8d3",
+          "sourceScreen": "projects/3726063121394347916/screens/a0ec617f5c7d49ecaf7ae25d674eb8d3",
+          "x": 460,
+          "y": 11617,
+          "width": 390,
+          "height": 1285,
+          "hidden": true
+        },
+        {
+          "id": "a1aee9b2293340a9a7b3aec92e9c9c9c",
+          "sourceScreen": "projects/3726063121394347916/screens/a1aee9b2293340a9a7b3aec92e9c9c9c",
+          "y": 2911,
+          "hidden": true
+        },
+        {
+          "id": "a5dca0590b1e4166b1c02807454ba907",
+          "sourceScreen": "projects/3726063121394347916/screens/a5dca0590b1e4166b1c02807454ba907",
+          "x": -1040,
+          "y": 11606,
+          "width": 390,
+          "height": 1130
+        },
+        {
+          "id": "a5e2715df09e44d592904241a2a38acd",
+          "sourceScreen": "projects/3726063121394347916/screens/a5e2715df09e44d592904241a2a38acd",
+          "x": 324,
+          "y": 11606,
+          "width": 390,
+          "height": 1114
+        },
+        {
+          "id": "a78dae52473142e187cf1b9321dd34c4",
+          "sourceScreen": "projects/3726063121394347916/screens/a78dae52473142e187cf1b9321dd34c4",
+          "x": -105,
+          "y": 11606,
+          "width": 390,
+          "height": 1264,
+          "hidden": true
+        },
+        {
+          "id": "abf2383476da4185ba8e9f16f5f0f9cf",
+          "sourceScreen": "projects/3726063121394347916/screens/abf2383476da4185ba8e9f16f5f0f9cf",
+          "y": 1632,
+          "width": 390,
+          "height": 780,
+          "hidden": true
+        },
+        {
+          "id": "b0b41ca1e6414ad09e8e980685623712",
+          "sourceScreen": "projects/3726063121394347916/screens/b0b41ca1e6414ad09e8e980685623712",
+          "x": 454,
+          "y": 27282,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "b2b37c80151242298cf6f78adb050efd",
+          "sourceScreen": "projects/3726063121394347916/screens/b2b37c80151242298cf6f78adb050efd",
+          "x": 675,
+          "y": 11575,
+          "width": 418,
+          "height": 968,
+          "hidden": true
+        },
+        {
+          "id": "b5cd5aba482a4214a13e7d249d1a6e94",
+          "sourceScreen": "projects/3726063121394347916/screens/b5cd5aba482a4214a13e7d249d1a6e94",
+          "x": 289,
+          "y": 11606,
+          "hidden": true
+        },
+        {
+          "id": "b8b71130fdd04b7d830a1ae0ecdbe3d0",
+          "sourceScreen": "projects/3726063121394347916/screens/b8b71130fdd04b7d830a1ae0ecdbe3d0",
+          "x": 1316,
+          "y": 25839,
+          "width": 390,
+          "height": 1087
+        },
+        {
+          "id": "b9f62aa4141a44fe8fa5ed00ca249e7a",
+          "sourceScreen": "projects/3726063121394347916/screens/b9f62aa4141a44fe8fa5ed00ca249e7a",
+          "x": 367,
+          "y": 11605,
+          "width": 390,
+          "height": 1119,
+          "hidden": true
+        },
+        {
+          "id": "be08b5697b5b4d7f8e06d0a88f31edbd",
+          "sourceScreen": "projects/3726063121394347916/screens/be08b5697b5b4d7f8e06d0a88f31edbd",
+          "x": 893,
+          "y": 24437,
+          "width": 394,
+          "height": 1022
+        },
+        {
+          "id": "be7ed12e295946efbbcd23dcb3c44f02",
+          "sourceScreen": "projects/3726063121394347916/screens/be7ed12e295946efbbcd23dcb3c44f02",
+          "x": 950,
+          "y": 11606,
+          "width": 404,
+          "height": 969,
+          "hidden": true
+        },
+        {
+          "id": "c2915c5e108646959c838f02a7885f2b",
+          "sourceScreen": "projects/3726063121394347916/screens/c2915c5e108646959c838f02a7885f2b",
+          "x": 254,
+          "y": 10617,
+          "width": 390,
+          "height": 926
+        },
+        {
+          "id": "c4face31084046c28ff200410940e6cc",
+          "sourceScreen": "projects/3726063121394347916/screens/c4face31084046c28ff200410940e6cc",
+          "y": 20163,
+          "width": 390,
+          "height": 1272
+        },
+        {
+          "id": "c929e0ec7b8e4aa8ad69dee2f48c726a",
+          "sourceScreen": "projects/3726063121394347916/screens/c929e0ec7b8e4aa8ad69dee2f48c726a",
+          "x": -608,
+          "y": 11606,
+          "width": 443,
+          "height": 1001,
+          "hidden": true
+        },
+        {
+          "id": "d2388d30226b43d08c4e2d56fad16904",
+          "sourceScreen": "projects/3726063121394347916/screens/d2388d30226b43d08c4e2d56fad16904",
+          "x": 852,
+          "y": 11606,
+          "width": 390,
+          "height": 1094,
+          "hidden": true
+        },
+        {
+          "id": "d548de4442d849989757435be38ce995",
+          "sourceScreen": "projects/3726063121394347916/screens/d548de4442d849989757435be38ce995",
+          "x": 429,
+          "y": 25839,
+          "width": 390,
+          "height": 1147
+        },
+        {
+          "id": "d7c37dcb53f447ad8cb2635b7ce4d45d",
+          "sourceScreen": "projects/3726063121394347916/screens/d7c37dcb53f447ad8cb2635b7ce4d45d",
+          "x": -2015,
+          "y": 11610,
+          "width": 390,
+          "height": 1130,
+          "hidden": true
+        },
+        {
+          "id": "d8c6ff627a77467ebaa328cfe8dcd1aa",
+          "sourceScreen": "projects/3726063121394347916/screens/d8c6ff627a77467ebaa328cfe8dcd1aa",
+          "x": 484,
+          "y": 47,
+          "width": 390,
+          "height": 1329,
+          "hidden": true
+        },
+        {
+          "id": "dbe31a577dcd4b36af8508c22d13b986",
+          "sourceScreen": "projects/3726063121394347916/screens/dbe31a577dcd4b36af8508c22d13b986",
+          "y": 6817,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "dea0a68893d34f6c91eb2684c2c6ac3d",
+          "sourceScreen": "projects/3726063121394347916/screens/dea0a68893d34f6c91eb2684c2c6ac3d",
+          "x": 908,
+          "y": 21499,
+          "width": 390,
+          "height": 1602
+        },
+        {
+          "id": "e05b314714c74b179cf5d94c76bed648",
+          "sourceScreen": "projects/3726063121394347916/screens/e05b314714c74b179cf5d94c76bed648",
+          "x": 925,
+          "y": 11618,
+          "width": 390,
+          "height": 884,
+          "hidden": true
+        },
+        {
+          "id": "e54cb9ae16214d8592bb77f3fd2c71c2",
+          "sourceScreen": "projects/3726063121394347916/screens/e54cb9ae16214d8592bb77f3fd2c71c2",
+          "y": 24501,
+          "width": 390,
+          "height": 1274
+        },
+        {
+          "id": "e7daa59423c84904a3792299498444dc",
+          "sourceScreen": "projects/3726063121394347916/screens/e7daa59423c84904a3792299498444dc",
+          "x": -112,
+          "y": 11610,
+          "width": 390,
+          "height": 1116
+        },
+        {
+          "id": "eac2c6e56d5d4ea19d4e2448022625c3",
+          "sourceScreen": "projects/3726063121394347916/screens/eac2c6e56d5d4ea19d4e2448022625c3",
+          "x": 491,
+          "y": 10609,
+          "width": 390,
+          "height": 916,
+          "hidden": true
+        },
+        {
+          "id": "ef20c2ba6d15495aba61214fa9a5143e",
+          "sourceScreen": "projects/3726063121394347916/screens/ef20c2ba6d15495aba61214fa9a5143e",
+          "x": 1816,
+          "y": 21499,
+          "width": 390,
+          "height": 1388
+        },
+        {
+          "id": "eff3fb4afafa4c5cb80daf655959eaff",
+          "sourceScreen": "projects/3726063121394347916/screens/eff3fb4afafa4c5cb80daf655959eaff",
+          "x": 2660,
+          "y": 11636,
+          "width": 390,
+          "height": 1014,
+          "hidden": true
+        },
+        {
+          "id": "f105c611532c4a94920d677ac3ba820a",
+          "sourceScreen": "projects/3726063121394347916/screens/f105c611532c4a94920d677ac3ba820a",
+          "y": 4468,
+          "hidden": true
+        },
+        {
+          "id": "f18da61e851e44afa7703b197dfd99e2",
+          "sourceScreen": "projects/3726063121394347916/screens/f18da61e851e44afa7703b197dfd99e2",
+          "x": 908,
+          "y": 18716,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "f6117aa5930045a38d9694e94d356328",
+          "sourceScreen": "projects/3726063121394347916/screens/f6117aa5930045a38d9694e94d356328",
+          "x": -86,
+          "y": 11608,
+          "width": 390,
+          "height": 1439,
+          "hidden": true
+        },
+        {
+          "id": "fa550ec0a45d4a8c8043baf42ff29303",
+          "sourceScreen": "projects/3726063121394347916/screens/fa550ec0a45d4a8c8043baf42ff29303",
+          "x": 781,
+          "y": 11610,
+          "width": 390,
+          "height": 1124,
+          "hidden": true
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      },
+      "backgroundTheme": "#c2782b"
+    },
+    {
+      "name": "projects/14627992386722467635",
+      "title": "Welcome Screen",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-20T18:51:33.836010Z",
+      "updateTime": "2025-09-20T19:02:13.861852Z",
+      "projectType": "TEXT_TO_UI_PRO",
+      "thumbnailScreenshot": {
+        "name": "projects/14627992386722467635/files/110782a115984203b98c64bd5394c3ae",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhNjKyrV7DeXzVQDi0tR7K1fi9SawO2k7DE6yNAI22lggSiXKsbdi9Oz_DxOrh4lG8BfkHXa_oI--J2wmeHWMGjhphoaiCdPEQoRCKHxEto9HNl31LLCvWo3KdelSLHmQWzFMcH0TuaVqoW8ThrQqPuxuHpiByQSOT_gZ1BD99uw5uJCdItirv0airDWxiWrNLS0zTUBTW0joAOjtLTIxv596fXxfmxddEbuU9zwxuLVhu_eVX6FWEVKF6a"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "PLUS_JAKARTA_SANS",
+        "roundness": "ROUND_TWELVE",
+        "customColor": "#b642f0",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "08a87897009a4ae0ac0f08323f29d25c",
+          "sourceScreen": "projects/14627992386722467635/screens/08a87897009a4ae0ac0f08323f29d25c",
+          "x": 1913,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "1a515ec159dd4725a2ece3aae8facee7",
+          "sourceScreen": "projects/14627992386722467635/screens/1a515ec159dd4725a2ece3aae8facee7",
+          "x": 1816,
+          "y": 1222,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "210fc7e064454cdface906c07c980733",
+          "sourceScreen": "projects/14627992386722467635/screens/210fc7e064454cdface906c07c980733",
+          "y": 1222,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "29333813b6ca4af4b250b60a78e8c739",
+          "sourceScreen": "projects/14627992386722467635/screens/29333813b6ca4af4b250b60a78e8c739",
+          "x": 454,
+          "y": 1222,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "4bdc296f26af491f863e7529ee27cc3c",
+          "sourceScreen": "projects/14627992386722467635/screens/4bdc296f26af491f863e7529ee27cc3c",
+          "x": 964,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "4ee32a45bbaf44899979a98518452e87",
+          "sourceScreen": "projects/14627992386722467635/screens/4ee32a45bbaf44899979a98518452e87",
+          "width": 390,
+          "height": 966
+        },
+        {
+          "id": "57eb6da6b7f94bcb93512692aad448a8",
+          "sourceScreen": "projects/14627992386722467635/screens/57eb6da6b7f94bcb93512692aad448a8",
+          "x": 1437,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "6ca44c9cff6c4092aa06368516367d0d",
+          "sourceScreen": "projects/14627992386722467635/screens/6ca44c9cff6c4092aa06368516367d0d",
+          "x": 908,
+          "y": 1222,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "c1d3eb2b1ee84f4b8707c189de5f1ccd",
+          "sourceScreen": "projects/14627992386722467635/screens/c1d3eb2b1ee84f4b8707c189de5f1ccd",
+          "x": 908,
+          "width": 390,
+          "height": 884,
+          "hidden": true
+        },
+        {
+          "id": "db5cab88552f470abf76cd0c68b011ff",
+          "sourceScreen": "projects/14627992386722467635/screens/db5cab88552f470abf76cd0c68b011ff",
+          "x": 1362,
+          "y": 1222,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "e427cb02b2ab4c27ae9da5a61758df4e",
+          "sourceScreen": "projects/14627992386722467635/screens/e427cb02b2ab4c27ae9da5a61758df4e",
+          "x": 454,
+          "width": 390,
+          "height": 884
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/6719970429376810103",
+      "title": "Please generate the same design",
+      "visibility": "PRIVATE",
+      "createTime": "2025-09-19T08:37:50.063420Z",
+      "updateTime": "2025-09-19T09:09:31.538588Z",
+      "projectType": "IMAGE_TO_UI",
+      "thumbnailScreenshot": {
+        "name": "projects/6719970429376810103/files/754627c137e04508a5581c7b8c3a81b2",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhErbq92Hurbk9iSkd1_wM5Cg9O8udaouCAzwEQ0zgvTC8LkDAPaUhneQ4GWyxB8q-zGZh0Pm2V5cyoIj7AT4xxb3ktESHtpOI4CtPaTM8PCJ1_zrcFlyMknFkF61Zpd3hyRPZQK0kxLPJzvXpVOzaqAwa0zdyAS_wjnimGaLjD50teOfQ2H3D4vD8nQ_1F2zTWSU3wsUc8daaB71hy9UDJlz8oZuRwNSD8cHwircYkSyRnC3ne9yaZ2_U"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "SPLINE_SANS",
+        "roundness": "ROUND_FULL",
+        "customColor": "#f9f506",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "46e6e53d0ded4808a8f7634b204b340e",
+          "sourceScreen": "projects/6719970429376810103/screens/46e6e53d0ded4808a8f7634b204b340e",
+          "x": 1362,
+          "y": 3252
+        },
+        {
+          "id": "5cdc13f1e81b46b9862be01918c6bc53",
+          "sourceScreen": "projects/6719970429376810103/screens/5cdc13f1e81b46b9862be01918c6bc53",
+          "y": 2048
+        },
+        {
+          "id": "a260bb43846d41c5a5ccb26833980b6f",
+          "sourceScreen": "projects/6719970429376810103/screens/a260bb43846d41c5a5ccb26833980b6f",
+          "x": 908,
+          "y": 3252
+        },
+        {
+          "id": "aab79394c2b04fd39c118e8aabe17ad7",
+          "sourceScreen": "projects/6719970429376810103/screens/aab79394c2b04fd39c118e8aabe17ad7",
+          "y": 3252
+        },
+        {
+          "id": "bde5d86bb5c84f1dacdb86a75b325ce9",
+          "sourceScreen": "projects/6719970429376810103/screens/bde5d86bb5c84f1dacdb86a75b325ce9",
+          "y": 948,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "be852d6c057f4767b374d642a2907238",
+          "sourceScreen": "projects/6719970429376810103/screens/be852d6c057f4767b374d642a2907238",
+          "x": 454,
+          "y": 3252
+        },
+        {
+          "id": "c25d8ed5115848b093731202a66be4bb",
+          "sourceScreen": "projects/6719970429376810103/screens/c25d8ed5115848b093731202a66be4bb",
+          "x": 23,
+          "y": -3,
+          "width": 390,
+          "height": 884
+        },
+        {
+          "id": "df1529595675425890ef7ed9e89f4b41",
+          "sourceScreen": "projects/6719970429376810103/screens/df1529595675425890ef7ed9e89f4b41",
+          "y": 2304
+        },
+        {
+          "id": "e7bff846a51f43979589bdd154427f99",
+          "sourceScreen": "projects/6719970429376810103/screens/e7bff846a51f43979589bdd154427f99",
+          "x": 1816,
+          "y": 3252
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    },
+    {
+      "name": "projects/12894418687894181711",
+      "title": "Gamification platform for team challenges with points and leaderboard.",
+      "visibility": "PRIVATE",
+      "createTime": "2025-06-13T02:30:47.322375Z",
+      "updateTime": "2025-09-19T08:48:55.777189Z",
+      "projectType": "TEXT_TO_UI",
+      "thumbnailScreenshot": {
+        "name": "projects/12894418687894181711/files/7c5c929d5be2498b94c2f2db47585217",
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiuFTfpG2LvlWNx3pFd1nh18_7EOVLkoi-XgjuMeMWm99nVWSIlXcYzgzVoN8Enz5ew7wHCgKXasWbUpdOuMs2RpvhicgPXT_r32mPPNJ_wnAB-P9WwnvY2QsS1j9EDTpJhvuKw8R4GXpRFeRPJGOW9oLB4Nmm1XoMA6YGFC3G3JwtJz-o1qSBBqg2V1ASydusHoiDCOBe2nduA1pOuidFf-88aExc4mcER5i5r8KsoAe4ySo8UHlexchdj"
+      },
+      "origin": "STITCH",
+      "deviceType": "MOBILE",
+      "designTheme": {
+        "colorMode": "LIGHT",
+        "font": "PLUS_JAKARTA_SANS",
+        "roundness": "ROUND_TWELVE",
+        "customColor": "#0c7ff2",
+        "saturation": 3
+      },
+      "screenInstances": [
+        {
+          "id": "748f6aa2176947948826be641e7a6364",
+          "sourceScreen": "projects/12894418687894181711/screens/748f6aa2176947948826be641e7a6364",
+          "x": 1362
+        },
+        {
+          "id": "c63a771d576a4d86a9043f856ac8e2c3",
+          "sourceScreen": "projects/12894418687894181711/screens/c63a771d576a4d86a9043f856ac8e2c3"
+        },
+        {
+          "id": "e7dcd0aa52a54270b1446d8ff5a4f958",
+          "sourceScreen": "projects/12894418687894181711/screens/e7dcd0aa52a54270b1446d8ff5a4f958",
+          "x": 908
+        },
+        {
+          "id": "f509847901474239b500dbbd69aeb5cd",
+          "sourceScreen": "projects/12894418687894181711/screens/f509847901474239b500dbbd69aeb5cd",
+          "x": 454
+        }
+      ],
+      "metadata": {
+        "userRole": "OWNER"
+      }
+    }
+  ]
+}

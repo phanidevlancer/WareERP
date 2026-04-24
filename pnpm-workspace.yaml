@@ -8,3 +8,7 @@ onlyBuiltDependencies:
   - msgpackr-extract
   - sharp
   - unrs-resolver
+
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver
