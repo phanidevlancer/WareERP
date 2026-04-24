@@ -44,7 +44,7 @@ function DispatchQueue() {
           <thead>
             <tr className="border-b bg-gray-50">
               {['SO Number', 'Customer', 'Warehouse', 'Amount', 'Status', 'Action'].map(h => (
-                <th key={h} className="px-4 py-3 text-left font-medium text-muted-foreground">{h}</th>
+                <th key={h} className="px-4 py-3 text-left label-caps text-muted-foreground">{h}</th>
               ))}
             </tr>
           </thead>

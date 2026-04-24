@@ -96,7 +96,7 @@ function ARPage() {
               <thead>
                 <tr className="border-b">
                   {['SO Number', 'Customer', 'Amount', 'Dispatch Date', 'Age (Days)', 'Bucket'].map(h => (
-                    <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-4">{h}</th>
+                    <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-4">{h}</th>
                   ))}
                 </tr>
               </thead>

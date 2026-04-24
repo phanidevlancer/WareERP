@@ -168,7 +168,7 @@ function SODetail() {
         <CardHeader><CardTitle className="text-base">Line Items</CardTitle></CardHeader>
         <CardContent>
           <table className="w-full text-sm">
-            <thead><tr className="border-b">{['Item', 'SKU', 'Qty', 'Rate', 'Disc %', 'Taxable', 'Total'].map(h => <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-4">{h}</th>)}</tr></thead>
+            <thead><tr className="border-b">{['Item', 'SKU', 'Qty', 'Rate', 'Disc %', 'Taxable', 'Total'].map(h => <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-4">{h}</th>)}</tr></thead>
             <tbody>
               {so.lineItems?.map((li: any) => {
                 const taxable = Number(li.taxableValue) || Number(li.qty) * Number(li.rate)

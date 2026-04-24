@@ -6,14 +6,9 @@ import {
 import { eq } from 'drizzle-orm'
 import { buildInvoicePdf } from '../lib/pdf/invoice.js'
 
-// pdfmake's server-side Printer class — @types/pdfmake covers the browser build only
-// so we declare the shape we need and load via require
+// pdfmake's new server-side API (0.3.x)
 // eslint-disable-next-line @typescript-eslint/no-var-requires
-const PdfPrinter = require('pdfmake/js/Printer').default as new (
-  fonts: Record<string, unknown>,
-) => {
-  createPdfKitDocument(docDef: unknown): NodeJS.EventEmitter & { end(): void }
-}
+const pdfmake = require('pdfmake')
 
 const fonts = {
   Helvetica: {
@@ -29,6 +24,8 @@ const fonts = {
     bolditalics: 'Courier-BoldOblique',
   },
 }
+
+pdfmake.fonts = fonts
 
 export async function invoiceRoutes(app: FastifyInstance) {
   app.get('/:id/pdf', async (request, reply) => {
@@ -83,18 +80,8 @@ export async function invoiceRoutes(app: FastifyInstance) {
       },
     })
 
-    const printer = new PdfPrinter(fonts)
-    const pdfDoc = printer.createPdfKitDocument(docDef)
-    const chunks: Buffer[] = []
-
-    await new Promise<void>((resolve, reject) => {
-      pdfDoc.on('data', (chunk: Buffer) => chunks.push(chunk))
-      pdfDoc.on('end', resolve)
-      pdfDoc.on('error', reject)
-      pdfDoc.end()
-    })
-
-    const pdfBuffer = Buffer.concat(chunks)
+    const pdfDoc = pdfmake.createPdf(docDef)
+    const pdfBuffer = await pdfDoc.getBuffer()
 
     reply
       .header('Content-Type', 'application/pdf')

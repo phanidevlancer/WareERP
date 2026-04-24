@@ -38,7 +38,7 @@ export default function SettingsPage() {
             <thead>
               <tr className="border-b">
                 {['Role', 'Email', 'Password', 'Access'].map(h => (
-                  <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-6">{h}</th>
+                  <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-6">{h}</th>
                 ))}
               </tr>
             </thead>

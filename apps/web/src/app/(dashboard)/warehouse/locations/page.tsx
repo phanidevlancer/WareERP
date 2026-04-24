@@ -95,7 +95,7 @@ function LocationsPage() {
                     <thead>
                       <tr className="border-b">
                         {['Zone', 'Rack', 'Bin', 'Status'].map(h => (
-                          <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-4">{h}</th>
+                          <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-4">{h}</th>
                         ))}
                       </tr>
                     </thead>

@@ -40,7 +40,7 @@ function MovementReport() {
               <thead>
                 <tr className="border-b">
                   {['Date', 'SKU', 'Item', 'Type', 'Ref', 'Qty', 'Note'].map(h => (
-                    <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-4">{h}</th>
+                    <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-4">{h}</th>
                   ))}
                 </tr>
               </thead>

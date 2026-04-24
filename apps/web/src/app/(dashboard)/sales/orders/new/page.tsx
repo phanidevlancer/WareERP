@@ -106,7 +106,7 @@ function NewSOForm() {
           </CardHeader>
           <CardContent>
             <table className="w-full text-sm">
-              <thead><tr className="border-b">{['Item', 'Qty', 'Rate (₹)', 'Disc %', 'GST %', 'Taxable', 'Total', ''].map(h => <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-3">{h}</th>)}</tr></thead>
+              <thead><tr className="border-b">{['Item', 'Qty', 'Rate (₹)', 'Disc %', 'GST %', 'Taxable', 'Total', ''].map(h => <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-3">{h}</th>)}</tr></thead>
               <tbody>
                 {lineItems.map((li, i) => {
                   const taxable = li.qty * li.rate * (1 - li.discountPct / 100)

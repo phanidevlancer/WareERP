@@ -57,7 +57,7 @@ export async function buildApp() {
 
 if (process.env.NODE_ENV !== 'test') {
   buildApp().then(app => {
-    app.listen({ port: 3001, host: '0.0.0.0' }, (err) => {
+    app.listen({ port: 3001, host: '::' }, (err) => {
       if (err) { console.error(err); process.exit(1) }
       console.log('🚀 API running on http://localhost:3001')
     })

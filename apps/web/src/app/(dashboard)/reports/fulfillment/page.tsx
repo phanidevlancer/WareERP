@@ -106,7 +106,7 @@ function FulfillmentReport() {
               <thead>
                 <tr className="border-b">
                   {['SO Number', 'Customer', 'Amount', 'Order Date', 'Status'].map(h => (
-                    <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-4">{h}</th>
+                    <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-4">{h}</th>
                   ))}
                 </tr>
               </thead>

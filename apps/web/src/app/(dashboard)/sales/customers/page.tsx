@@ -65,7 +65,7 @@ function CustomersList() {
       {showForm && <CustomerForm onSave={() => { setShowForm(false); refetch() }} />}
       <div className="border rounded-lg bg-white overflow-hidden">
         <table className="w-full text-sm">
-          <thead><tr className="border-b bg-gray-50">{['Name', 'GSTIN', 'Email', 'State', 'Credit Limit', 'Terms'].map(h => <th key={h} className="px-4 py-3 text-left font-medium text-muted-foreground">{h}</th>)}</tr></thead>
+          <thead><tr className="border-b bg-gray-50">{['Name', 'GSTIN', 'Email', 'State', 'Credit Limit', 'Terms'].map(h => <th key={h} className="px-4 py-3 text-left label-caps text-muted-foreground">{h}</th>)}</tr></thead>
           <tbody>
             {isLoading ? <tr><td colSpan={6} className="px-4 py-8 text-center text-muted-foreground">Loading...</td></tr>
               : customers.length === 0 ? <tr><td colSpan={6}><EmptyState title="No customers yet" /></td></tr>

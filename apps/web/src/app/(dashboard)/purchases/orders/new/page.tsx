@@ -110,7 +110,7 @@ function NewPOForm() {
               <thead>
                 <tr className="border-b">
                   {['Item', 'Qty', 'Rate (₹)', 'GST %', 'Taxable', 'Total', ''].map(h => (
-                    <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-3">{h}</th>
+                    <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-3">{h}</th>
                   ))}
                 </tr>
               </thead>

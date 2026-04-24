@@ -160,8 +160,8 @@ function ItemDetail() {
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b">
-                  <th className="text-left py-2 text-muted-foreground font-medium">Warehouse</th>
-                  <th className="text-right py-2 text-muted-foreground font-medium">Qty ({item.uom})</th>
+                  <th className="text-left py-2 text-muted-foreground label-caps">Warehouse</th>
+                  <th className="text-right py-2 text-muted-foreground label-caps">Qty ({item.uom})</th>
                 </tr>
               </thead>
               <tbody>

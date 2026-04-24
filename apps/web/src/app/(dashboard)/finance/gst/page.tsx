@@ -61,7 +61,7 @@ function GSTSummary() {
           <CardContent>
             {intraState.length === 0 ? <p className="text-sm text-muted-foreground">No intra-state invoices</p> : (
               <table className="w-full text-xs">
-                <thead><tr className="border-b">{['Invoice No.', 'Taxable', 'CGST', 'SGST', 'Total'].map(h => <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-2">{h}</th>)}</tr></thead>
+                <thead><tr className="border-b">{['Invoice No.', 'Taxable', 'CGST', 'SGST', 'Total'].map(h => <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-2">{h}</th>)}</tr></thead>
                 <tbody>
                   {intraState.map((inv: any) => (
                     <tr key={inv.id} className="border-b last:border-0">
@@ -83,7 +83,7 @@ function GSTSummary() {
           <CardContent>
             {interState.length === 0 ? <p className="text-sm text-muted-foreground">No inter-state invoices</p> : (
               <table className="w-full text-xs">
-                <thead><tr className="border-b">{['Invoice No.', 'Taxable', 'IGST', 'Total'].map(h => <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-2">{h}</th>)}</tr></thead>
+                <thead><tr className="border-b">{['Invoice No.', 'Taxable', 'IGST', 'Total'].map(h => <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-2">{h}</th>)}</tr></thead>
                 <tbody>
                   {interState.map((inv: any) => (
                     <tr key={inv.id} className="border-b last:border-0">
@@ -110,7 +110,7 @@ function GSTSummary() {
               <thead>
                 <tr className="border-b">
                   {['Invoice No.', 'Customer', 'Type', 'Taxable', 'CGST', 'SGST', 'IGST', 'Total', 'Date'].map(h => (
-                    <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-3">{h}</th>
+                    <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-3">{h}</th>
                   ))}
                 </tr>
               </thead>

@@ -68,7 +68,7 @@ function InvoicesList() {
           <thead>
             <tr className="border-b bg-gray-50">
               {['Invoice No.', 'SO Number', 'Customer', 'Type', 'Taxable', 'Tax', 'Total', 'Date', 'Status', ''].map(h => (
-                <th key={h} className="px-4 py-3 text-left font-medium text-muted-foreground">{h}</th>
+                <th key={h} className="px-4 py-3 text-left label-caps text-muted-foreground">{h}</th>
               ))}
             </tr>
           </thead>

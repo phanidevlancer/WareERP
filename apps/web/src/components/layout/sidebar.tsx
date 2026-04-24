@@ -25,9 +25,9 @@ function NavItemComponent({ item, depth = 0 }: { item: NavItem; depth?: number }
         <button
           onClick={() => setOpen(!open)}
           className={cn(
-            'w-full flex items-center gap-2 px-3 py-2 text-sm rounded-md hover:bg-accent transition-colors text-foreground/80',
-            isGroupActive && 'bg-accent font-medium text-foreground',
-            depth > 0 && 'pl-6'
+            'w-full flex items-center gap-3 px-4 py-3 text-sm font-medium rounded-lg hover:bg-white/10 transition-colors duration-200 text-indigo-100 hover:text-white group',
+            isGroupActive && 'bg-white/10 text-white backdrop-blur-sm border-l-4 border-white opacity-90',
+            depth > 0 && 'pl-8'
           )}
         >
           <Icon className="h-4 w-4 shrink-0" />
@@ -49,9 +49,9 @@ function NavItemComponent({ item, depth = 0 }: { item: NavItem; depth?: number }
     <Link
       href={item.href}
       className={cn(
-        'flex items-center gap-2 px-3 py-2 text-sm rounded-md hover:bg-accent transition-colors text-foreground/80',
-        isActive && 'bg-accent font-medium text-foreground border-l-2 border-primary',
-        depth > 0 && 'pl-8'
+        'flex items-center gap-3 px-4 py-3 text-sm font-medium rounded-lg hover:bg-white/10 transition-colors duration-200 text-indigo-100 hover:text-white group',
+        isActive && 'bg-white/10 text-white backdrop-blur-sm border-l-4 border-white opacity-90',
+        depth > 0 && 'pl-10'
       )}
     >
       <Icon className="h-4 w-4 shrink-0" />
@@ -62,18 +62,25 @@ function NavItemComponent({ item, depth = 0 }: { item: NavItem; depth?: number }
 
 export function Sidebar() {
   return (
-    <aside className="w-60 border-r bg-background flex flex-col h-screen fixed left-0 top-0 z-30">
-      <div className="p-4 border-b flex items-center gap-2">
-        <Warehouse className="h-6 w-6 text-primary" />
-        <span className="font-bold text-lg">WareSmart</span>
-      </div>
-      <nav className="flex-1 overflow-y-auto p-2 space-y-0.5">
-        {navItems.map(item => (
-          <NavItemComponent key={item.href} item={item} />
-        ))}
-      </nav>
-      <div className="p-3 border-t text-xs text-muted-foreground">
-        ERP v2.0 — Demo
+    <aside className="fixed left-0 top-0 h-screen w-64 border-r border-indigo-500/20 bg-[#3046D3] dark:bg-slate-900 shadow-2xl z-50">
+      <div className="flex flex-col h-full p-4 space-y-2">
+        <div className="px-4 py-6 mb-4 flex items-center space-x-3">
+          <div className="w-8 h-8 rounded bg-white flex items-center justify-center shrink-0">
+            <Warehouse className="h-5 w-5 text-[#3046D3]" strokeWidth={2.5} />
+          </div>
+          <div>
+            <h1 className="text-xl font-black tracking-tight text-white">WareSmart</h1>
+            <p className="text-[10px] text-indigo-200 font-medium tracking-wide uppercase mt-0.5">Enterprise Resource Planning</p>
+          </div>
+        </div>
+        <nav className="flex-1 space-y-1 font-sans antialiased text-sm font-medium overflow-y-auto">
+          {navItems.map(item => (
+            <NavItemComponent key={item.href} item={item} />
+          ))}
+        </nav>
+        <div className="pt-4 border-t border-white/10 text-xs text-indigo-200/60 px-4 pb-2">
+          ERP v2.0 — Demo
+        </div>
       </div>
     </aside>
   )

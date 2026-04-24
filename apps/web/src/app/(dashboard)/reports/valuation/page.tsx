@@ -57,7 +57,7 @@ function ValuationReport() {
               <thead>
                 <tr className="border-b">
                   {['SKU', 'Item Name', 'UOM', 'Qty on Hand', 'Avg Cost', 'Total Value', 'Reorder Point', 'Status'].map(h => (
-                    <th key={h} className="pb-2 text-left font-medium text-muted-foreground pr-4">{h}</th>
+                    <th key={h} className="pb-2 text-left label-caps text-muted-foreground pr-4">{h}</th>
                   ))}
                 </tr>
               </thead>
